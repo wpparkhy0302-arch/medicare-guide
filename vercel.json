@@ -1,0 +1,15 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/does-medicare-cover-:topic(dental|vision|hearing-aids|nursing-home)-in-:state-2026",
+      "destination": "/states/:state",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/guides",
+      "permanent": true
+    }
+  ]
+}

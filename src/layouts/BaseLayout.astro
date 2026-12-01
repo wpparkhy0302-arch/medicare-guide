@@ -2,8 +2,9 @@
 interface Props {
   title: string;
   description?: string;
+  noindex?: boolean;
 }
-const { title, description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
+const { title, noindex = false, description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
 
 const orgSchema = JSON.stringify({
   "@context": "https://schema.org",
@@ -32,6 +33,8 @@ const orgSchema = JSON.stringify({
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description} />
+  <link rel="canonical" href={new URL(Astro.url.pathname.replace(/(.)\/$/, '$1'), Astro.site)} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
   <title>{title} | US Medicare Guide</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <!-- Google AdSense -->
@@ -165,18 +168,6 @@ const orgSchema = JSON.stringify({
       </nav>
     </div>
   </header>
-
-  <!-- Top Banner Ad -->
-  <div class="ad-banner">
-    <div class="ad-label">Advertisement</div>
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-2204132369832933"
-         data-ad-slot="1111111111"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </div>
 
   <!-- Independence notice -->
   <div class="independence-bar">

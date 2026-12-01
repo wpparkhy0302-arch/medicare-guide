@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import AdSlot from '../../components/AdSlot.astro';
 import AuthorBio from '../../components/AuthorBio.astro';
 import Sources from '../../components/Sources.astro';
 import statesData from '../../data/states.json';
@@ -15,8 +14,6 @@ export function getStaticPaths() {
 const { abbr, stateData } = Astro.props;
 const { name, dental, vision, hearingAids, nursingHome, cms_data } = stateData;
 
-const buildDate = new Date().toISOString().split('T')[0];
-const buildDateDisplay = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 
 const pageSchema = JSON.stringify({
   "@context": "https://schema.org",
@@ -24,7 +21,6 @@ const pageSchema = JSON.stringify({
   "headline": `${name} Medicare Coverage — Dental, Vision, Hearing, Nursing Home`,
   "description": `Medicare dental, vision, hearing aids, and nursing home coverage information for ${name}. Find programs, costs, and tips.`,
   "url": `https://medicarecoverinfo.com/states/${stateData.slug}`,
-  "dateModified": buildDate,
   "author": {
     "@type": "Person",
     "name": "Jinsoo Park",
@@ -95,6 +91,7 @@ const coverageBadge = (level: string) => {
 ---
 
 <BaseLayout
+  noindex
   title={`${name} Medicare Coverage — Dental, Vision, Hearing, Nursing Home`}
   description={`Medicare dental, vision, hearing aids, and nursing home coverage information for ${name}. Find programs, costs, and tips.`}
 >
@@ -128,17 +125,11 @@ const coverageBadge = (level: string) => {
           </a>
         ))}
       </div>
-      <!-- Last updated -->
-      <div class="last-updated-badge">
-        Last updated: <time datetime={buildDate}>{buildDateDisplay}</time>
-      </div>
     </div>
   </div>
 
   <div class="page-body">
     <div class="container">
-
-      <AdSlot slot="5555555555" format="horizontal" />
 
       <!-- Topic sections -->
       {topics.map((topic, i) => {
@@ -184,14 +175,9 @@ const coverageBadge = (level: string) => {
               </div>
             </div>
 
-            {i === 1 && (
-              <AdSlot slot="6666666666" format="rectangle" />
-            )}
           </section>
         );
       })}
-
-      <AdSlot slot="7777777777" format="horizontal" />
 
       <!-- CMS Data Section -->
       <section class="cms-section">

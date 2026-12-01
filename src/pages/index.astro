@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import USMap from '../components/USMap.astro';
-import AdSlot from '../components/AdSlot.astro';
 import statesData from '../data/states.json';
 
 const states = Object.entries(statesData)
@@ -23,10 +22,6 @@ const states = Object.entries(statesData)
     </div>
   </section>
 
-  <div class="container">
-    <AdSlot slot="2222222222" format="horizontal" />
-  </div>
-
   <section class="states-grid-section">
     <div class="container">
       <h2>Browse All 50 States</h2>
@@ -41,13 +36,9 @@ const states = Object.entries(statesData)
     </div>
   </section>
 
-  <div class="container">
-    <AdSlot slot="3333333333" format="rectangle" />
-  </div>
-
   <section id="topics" class="topics-section">
     <div class="container">
-      <h2>Medicare Supplemental Coverage Areas</h2>
+      <h2>What Original Medicare Doesn't Cover</h2>
       <p class="section-sub">Original Medicare (Parts A &amp; B) does not cover most dental, vision, or hearing aid costs. Here's what you need to know.</p>
       <div class="topics-grid">
         <div class="topic-card" id="dental">
@@ -97,10 +88,6 @@ const states = Object.entries(statesData)
       </div>
     </div>
   </section>
-
-  <div class="container">
-    <AdSlot slot="4444444444" format="horizontal" />
-  </div>
 
   <section id="about" class="about-section">
     <div class="container">
@@ -163,7 +150,7 @@ const states = Object.entries(statesData)
         <details class="faq-item">
           <summary>How does Medicare cover nursing home stays?</summary>
           <div class="faq-body">
-            <p><strong>Medicare Part A</strong> covers skilled nursing facility (SNF) care for up to <strong>100 days per benefit period</strong>, but only after a qualifying 3-day inpatient hospital stay. Days 1–20 are fully covered; days 21–100 require a daily coinsurance payment (approximately $204/day in 2025). Medicare does <strong>not</strong> cover long-term custodial care. <strong>Medicaid</strong> covers long-term nursing home costs for eligible low-income individuals. Contact your state SHIP for guidance.</p>
+            <p><strong>Medicare Part A</strong> covers skilled nursing facility (SNF) care for up to <strong>100 days per benefit period</strong>, but only after a qualifying 3-day inpatient hospital stay. Days 1–20 are fully covered; days 21–100 require a daily coinsurance payment ($217/day in 2026, per CMS). Medicare does <strong>not</strong> cover long-term custodial care. <strong>Medicaid</strong> covers long-term nursing home costs for eligible low-income individuals. Contact your state SHIP for guidance.</p>
           </div>
         </details>
 
