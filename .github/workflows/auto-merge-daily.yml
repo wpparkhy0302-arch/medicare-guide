@@ -1,0 +1,32 @@
+# Auto-publish daily guide PRs.
+# When Vercel reports a successful preview deployment for the head commit of an
+# open PR from a `daily/*` branch (same repo, base = master), merge that PR.
+# Merging to master triggers the Vercel production deployment.
+name: Auto-merge daily guides
+
+on:
+  status:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: github.event.context == 'Vercel' && github.event.state == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge the daily PR for this commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.sha }}
+        run: |
+          set -euo pipefail
+          pr=$(gh api "repos/$REPO/commits/$SHA/pulls" --jq \
+            "[.[] | select(.state == \"open\" and .base.ref == \"master\" and (.head.ref | startswith(\"daily/\")) and .head.repo.full_name == \"$REPO\")][0].number // empty")
+          if [ -z "$pr" ]; then echo "No open daily PR for $SHA"; exit 0; fi
+          head=$(gh api "repos/$REPO/pulls/$pr" --jq .head.sha)
+          if [ "$head" != "$SHA" ]; then echo "PR #$pr head moved on ($head); skipping"; exit 0; fi
+          echo "Merging PR #$pr at $SHA"
+          gh api -X PUT "repos/$REPO/pulls/$pr/merge" -f merge_method=merge -f sha="$SHA"
