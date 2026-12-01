@@ -12,7 +12,9 @@ export function getStaticPaths() {
 }
 
 const { abbr, stateData } = Astro.props;
-const { name, dental, vision, hearingAids, nursingHome, cms_data } = stateData;
+const { name, cms_data } = stateData;
+const guideModules = import.meta.glob('../../data/state-guides/*.json', { eager: true });
+const guide: any = (guideModules[`../../data/state-guides/${stateData.slug}.json`] as any)?.default ?? null;
 
 
 const pageSchema = JSON.stringify({
@@ -31,6 +33,7 @@ const pageSchema = JSON.stringify({
     "name": "US Medicare Guide",
     "url": "https://medicarecoverinfo.com"
   },
+  ...(guide ? { "dateModified": guide.reviewedOn } : {}),
   "inLanguage": "en-US"
 });
 
@@ -43,57 +46,29 @@ function fmt(n: number) {
   return n ? n.toLocaleString('en-US') : 'N/A';
 }
 
-const topics = [
-  {
-    id: 'dental',
-    label: 'Dental',
-    icon: '🦷',
-    color: '#0f7490',
-    bg: '#ecfeff',
-    border: '#a5f3fc',
-    data: dental,
-  },
-  {
-    id: 'vision',
-    label: 'Vision',
-    icon: '👁️',
-    color: '#7c3aed',
-    bg: '#f5f3ff',
-    border: '#ddd6fe',
-    data: vision,
-  },
-  {
-    id: 'hearing-aids',
-    label: 'Hearing Aids',
-    icon: '👂',
-    color: '#b45309',
-    bg: '#fffbeb',
-    border: '#fde68a',
-    data: hearingAids,
-  },
-  {
-    id: 'nursing-home',
-    label: 'Nursing Home',
-    icon: '🏥',
-    color: '#166534',
-    bg: '#f0fdf4',
-    border: '#bbf7d0',
-    data: nursingHome,
-  },
-];
+const verified = !!guide;
 
-const coverageBadge = (level: string) => {
-  if (level === 'Comprehensive') return { text: 'Comprehensive', cls: 'badge-green' };
-  if (level === 'Moderate') return { text: 'Moderate', cls: 'badge-blue' };
-  if (level === 'Limited') return { text: 'Limited', cls: 'badge-yellow' };
-  return { text: 'Not Covered', cls: 'badge-red' };
+// Rank this state against all 50 using the CMS figures already in states.json
+const all = Object.values(statesData as Record<string, any>).map((s: any) => s.cms_data?.enrollment_2024 ?? {});
+const allPlans = Object.values(statesData as Record<string, any>).map((s: any) => s.cms_data?.plan_landscape_2025 ?? {});
+const rankOf = (vals: number[], v: number) => vals.filter(x => x > v).length + 1;
+const totalBen = all.reduce((a, e) => a + (e.total_beneficiaries ?? 0), 0);
+const totalMA = all.reduce((a, e) => a + (e.ma_enrollment ?? 0), 0);
+const nationalMAPct = Math.round((totalMA / totalBen) * 1000) / 10;
+const dualPct = enroll.total_beneficiaries ? Math.round((enroll.dual_eligible / enroll.total_beneficiaries) * 1000) / 10 : 0;
+const ranks = {
+  beneficiaries: rankOf(all.map(e => e.total_beneficiaries ?? 0), enroll.total_beneficiaries ?? 0),
+  maShare: rankOf(all.map(e => e.ma_penetration_pct ?? 0), enroll.ma_penetration_pct ?? 0),
+  plans: rankOf(allPlans.map(p => p.total_plan_count ?? 0), plans.total_plan_count ?? 0),
+  dualShare: rankOf(all.map(e => e.total_beneficiaries ? e.dual_eligible / e.total_beneficiaries : 0), dualPct / 100),
 };
+const reviewedDisplay = verified ? new Date(guide.reviewedOn + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
 ---
 
 <BaseLayout
-  noindex
-  title={`${name} Medicare Coverage — Dental, Vision, Hearing, Nursing Home`}
-  description={`Medicare dental, vision, hearing aids, and nursing home coverage information for ${name}. Find programs, costs, and tips.`}
+  noindex={!verified}
+  title={`Medicare in ${name}: State Rules, Costs Help & Local Counseling`}
+  description={`What's different about Medicare in ${name}: Medigap rules, Medicare Savings Programs, long-term care help, CMS enrollment data and free SHIP counseling.`}
 >
   <script slot="head" type="application/ld+json" set:html={pageSchema}></script>
   <!-- Breadcrumb -->
@@ -113,78 +88,54 @@ const coverageBadge = (level: string) => {
       <div class="state-hero-inner">
         <div class="state-badge">{abbr}</div>
         <div>
-          <h1>{name} Medicare Coverage Guide</h1>
-          <p>Find dental, vision, hearing aid, and nursing home Medicare benefits available to {name} residents.</p>
+          <h1>Medicare in {name}</h1>
+          <p>The state-specific rules, programs and data that matter if you're on Medicare in {name}.</p>
         </div>
       </div>
       <!-- Quick nav -->
       <div class="quick-nav">
-        {topics.map(t => (
-          <a href={`#${t.id}`} class="quick-nav-item">
-            <span>{t.icon}</span> {t.label}
-          </a>
-        ))}
+        {guide?.sections.map((sec: any) => <a href={`#${sec.id}`} class="quick-nav-item">{sec.heading.split(':')[0].replace(/ in .*$/,'')}</a>)}
+        <a href="#data" class="quick-nav-item">📊 {name} by the numbers</a>
       </div>
+      {verified && <div class="last-updated-badge">Reviewed against sources: <time datetime={guide.reviewedOn}>{reviewedDisplay}</time></div>}
     </div>
   </div>
 
   <div class="page-body">
     <div class="container">
 
-      <!-- Topic sections -->
-      {topics.map((topic, i) => {
-        const badge = coverageBadge(topic.data.coverage);
-        return (
-          <section
-            id={topic.id}
-            class="topic-section"
-            style={`--topic-color:${topic.color}; --topic-bg:${topic.bg}; --topic-border:${topic.border};`}
-          >
-            <div class="topic-header">
-              <div class="topic-title-row">
-                <span class="topic-emoji">{topic.icon}</span>
-                <h2>{name} {topic.label} Coverage</h2>
-              </div>
-              <span class={`badge ${badge.cls}`}>{badge.text}</span>
-            </div>
-
-            <p class="topic-desc">{topic.data.description}</p>
-
-            <div class="topic-grid">
-              <!-- Programs -->
-              <div class="info-card">
-                <h3>Available Programs</h3>
-                <ul class="check-list">
-                  {topic.data.programs.map((p: string) => <li>{p}</li>)}
-                </ul>
-              </div>
-
-              <!-- Cost & Tips -->
-              <div>
-                <div class="info-card cost-card">
-                  <h3>Typical Out-of-Pocket Cost</h3>
-                  <p class="cost-value">{topic.data.avgCost}</p>
-                  <p class="cost-note">Costs vary by plan, provider, and income. Dual-eligible (Medicare + Medicaid) beneficiaries often pay much less.</p>
-                </div>
-                <div class="info-card tips-card">
-                  <h3>Tips for {name} Residents</h3>
-                  <ol class="tips-list">
-                    {topic.data.tips.map((tip: string) => <li>{tip}</li>)}
-                  </ol>
-                </div>
-              </div>
-            </div>
-
-          </section>
-        );
-      })}
+      {verified ? (
+        <article class="state-guide">
+          <p class="guide-intro">{guide.intro}</p>
+          {guide.sections.map((sec: any) => (
+            <section id={sec.id} class="guide-section">
+              <h2>{sec.heading}</h2>
+              {sec.paragraphs.map((t: string) => <p>{t}</p>)}
+              <p class="takeaway"><strong>Bottom line:</strong> {sec.takeaway}</p>
+              <details class="sec-sources">
+                <summary>Sources for this section</summary>
+                <ul>{sec.sources.map((src: any) => <li><a href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a></li>)}</ul>
+              </details>
+            </section>
+          ))}
+        </article>
+      ) : (
+        <p class="guide-pending">We're still verifying the {name}-specific rules for this page against official sources. Until then, see our <a href="/guides">national Medicare guides</a> or call {ship.name ?? `the ${name} SHIP`} for free help.</p>
+      )}
 
       <!-- CMS Data Section -->
-      <section class="cms-section">
+      <section class="cms-section" id="data">
         <h2>
           <span class="cms-badge">📊 Live CMS Data</span>
-          {name} Medicare Snapshot
+          {name} Medicare by the Numbers
         </h2>
+        <ul class="rank-list">
+          <li><strong>{fmt(enroll.total_beneficiaries)}</strong> people on Medicare — <strong>#{ranks.beneficiaries}</strong> of 50 states.</li>
+          <li><strong>{enroll.ma_penetration_pct}%</strong> chose Medicare Advantage, vs. <strong>{nationalMAPct}%</strong> across all 50 states (<strong>#{ranks.maShare}</strong> highest).</li>
+          <li><strong>{dualPct}%</strong> also qualify for Medicaid (dual eligible) — <strong>#{ranks.dualShare}</strong> of 50.</li>
+          <li><strong>{plans.total_plan_count}</strong> Medicare Advantage plans offered in 2025 — <strong>#{ranks.plans}</strong> of 50.</li>
+        </ul>
+        <p class="data-note">Rankings are calculated by US Medicare Guide from the CMS figures below. Enrollment is from 2024 and plan counts from 2025, the latest years in our dataset; newer CMS releases may differ.</p>
         <p class="cms-source">
           Source: <strong>CMS Medicare Monthly Enrollment 2024</strong> &amp; <strong>CMS MA Landscape 2025</strong>
           — public data from <a href="https://data.cms.gov" target="_blank" rel="noopener">data.cms.gov</a>
@@ -523,4 +474,16 @@ const coverageBadge = (level: string) => {
     transition: all 0.15s;
   }
   .back-btn:hover { background: #eff6ff; text-decoration: none; }
+  .state-guide { max-width: 760px; margin: 2rem auto; }
+  .guide-intro { font-size: 1.05rem; color: #334155; line-height: 1.75; margin-bottom: 1.5rem; }
+  .guide-section { margin: 2rem 0; scroll-margin-top: 1rem; }
+  .guide-section h2 { font-size: 1.35rem; color: #0f3578; margin-bottom: 0.75rem; }
+  .guide-section p { line-height: 1.75; color: #1e293b; margin-bottom: 0.9rem; }
+  .takeaway { background: #eff6ff; border-left: 4px solid #2563eb; padding: 0.75rem 1rem; border-radius: 6px; }
+  .sec-sources { font-size: 0.85rem; color: #475569; }
+  .sec-sources summary { cursor: pointer; font-weight: 600; }
+  .sec-sources ul { margin: 0.5rem 0 0 1.2rem; }
+  .guide-pending { max-width: 760px; margin: 2rem auto; padding: 1rem; background: #f8fafc; border-radius: 8px; }
+  .rank-list { margin: 1rem 0 0.5rem 1.2rem; line-height: 1.9; }
+  .data-note { font-size: 0.8rem; color: #64748b; margin-bottom: 1rem; }
 </style>

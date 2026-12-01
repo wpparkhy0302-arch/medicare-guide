@@ -1,0 +1,67 @@
+{
+  "reviewedOn": "2026-12-01",
+  "intro": "Most Medicare rules are federal, so the basics work the same in Ohio as anywhere else. What does change at the state line is who sells Medigap to whom, how Ohio Medicaid helps with Medicare costs, which programs pay for care at home, and where to get free local help. This page covers only those Ohio-specific pieces, each checked against an official or primary source.",
+  "sections": [
+    {
+      "id": "medigap-under-65",
+      "heading": "Medigap if you're under 65 and on Medicare in Ohio",
+      "paragraphs": [
+        "Federal law guarantees a six-month Medigap open enrollment window once you are 65 or older and enrolled in Part B. It does not require insurers to sell Medigap to people under 65 who qualify for Medicare through a disability or ESRD. Most states have filled that gap with their own law. Ohio has not.",
+        "In practice, that means Ohioans under 65 generally cannot buy a Medigap policy at all. Your realistic options are a Medicare Advantage plan, Original Medicare plus Part D on its own, or Medicaid if you qualify. When you turn 65, you get the normal federal Medigap open enrollment period and can buy any Medigap plan sold in Ohio at standard 65-year-old rates, with no health questions.",
+        "Bills to require under-65 Medigap access have been introduced in the Ohio General Assembly (for example, House Bill 24 in the 136th General Assembly). As of the review date on this page, none has become law."
+      ],
+      "takeaway": "Under 65 in Ohio: don't count on Medigap. Mark the month you turn 65 — that's your guaranteed-issue window.",
+      "sources": [
+        { "label": "healthinsurance.org — Medicare in Ohio", "url": "https://www.healthinsurance.org/medicare/ohio/" },
+        { "label": "KFF — Medigap guaranteed issue: federal and state rules", "url": "https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/" },
+        { "label": "Ohio Legislature — HB 24 (136th GA), as introduced", "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb24/00_IN/html/" }
+      ]
+    },
+    {
+      "id": "medicare-savings-programs",
+      "heading": "Help paying Medicare premiums: Ohio's Medicare Savings Programs",
+      "paragraphs": [
+        "Ohio Medicaid runs four Medicare premium assistance programs, which Ohio's rules group under the name MPAP: QMB, SLMB, QI-1 and QDWI. QMB pays Part A and Part B premiums plus Medicare deductibles and coinsurance. SLMB and QI-1 pay the Part B premium, which is $202.90 a month for most people in 2026.",
+        "A practical bonus: qualifying for a Medicare Savings Program also qualifies you for Extra Help with Part D drug costs.",
+        "The income and asset limits change every year, and different websites quote slightly different numbers depending on whether they include Ohio's $20 income disregard. Use the Ohio Department of Medicaid's own chart for the current figures rather than a third-party table. You can apply at benefits.ohio.gov or by calling the Ohio Medicaid consumer hotline at 1-800-324-8680."
+      ],
+      "takeaway": "If your income is modest, check MSP eligibility before you pick a plan — it can be worth over $2,400 a year in Part B premiums alone.",
+      "sources": [
+        { "label": "Ohio Administrative Code 5160:1-3-02.1 — Medicare premium assistance programs", "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160:1-3-02.1" },
+        { "label": "Ohio Department of Medicaid — 2026 Aged, Blind & Disabled income chart (PDF)", "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families%2C%20Individuals/Programs/whoQualifies/2026_Aged_Blind_Disabled_Individuals.pdf" },
+        { "label": "Medicare.gov — Medicare Savings Programs", "url": "https://www.medicare.gov/medicare-savings-programs" },
+        { "label": "CMS — 2026 Medicare Parts A & B premiums and deductibles", "url": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" }
+      ]
+    },
+    {
+      "id": "care-at-home",
+      "heading": "Staying at home instead of a nursing home: the PASSPORT waiver",
+      "paragraphs": [
+        "Medicare covers short skilled nursing facility stays after a qualifying hospital stay — in 2026 you pay nothing for days 1–20 and $217 a day for days 21–100 — but it does not pay for long-term custodial care. In Ohio, that long-term role falls to Medicaid.",
+        "PASSPORT is Ohio Medicaid's home and community-based services waiver for people 65 and older, and for people 60–64 with a physical disability, who need a nursing-home level of care but want to stay at home. The Ohio Department of Aging runs it day to day. Services include personal care, home-delivered or alternative meals, chore help, adult day services and home modifications.",
+        "Two things to know before you apply. First, people who have both Medicare and Medicaid usually get these services through a MyCare Ohio plan instead of standalone PASSPORT, and Ohio has been expanding MyCare statewide. Second, enrollment can be capped, so there may be a waiting list. To start, submit form ODM 02399 to your county Department of Job and Family Services."
+      ],
+      "takeaway": "Medicare won't pay for long-term care at home or in a facility. In Ohio, ask about PASSPORT or MyCare Ohio early — before a crisis.",
+      "sources": [
+        { "label": "Ohio Department of Medicaid — PASSPORT waiver fact sheet (PDF)", "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families%2C%20Individuals/Programs/Waivers/HCBSWaivers/ProgramInformation/PASSPORT.pdf" },
+        { "label": "Ohio Department of Medicaid — HCBS nursing facility waiver programs (PDF)", "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Families,%20Individuals/Programs/HCBS/HCBS%20NF%20Waiver%20Programs.pdf" },
+        { "label": "Ohio Administrative Code 5160-31-03 — PASSPORT HCBS waiver", "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-31-03" },
+        { "label": "Medicare.gov — Skilled nursing facility care", "url": "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care" }
+      ]
+    },
+    {
+      "id": "local-help",
+      "heading": "Free, unbiased help in Ohio",
+      "paragraphs": [
+        "Ohio's SHIP is the Ohio Senior Health Insurance Information Program (OSHIIP), a division of the Ohio Department of Insurance. Counselors compare plans with you, explain Medigap and Medicare Advantage trade-offs, and help with Extra Help and MSP applications. They don't sell insurance. Call 1-800-686-1578 or email oshiipmail@insurance.ohio.gov.",
+        "If you spot a charge you don't recognize on a Medicare Summary Notice, Ohio's Senior Medicare Patrol is run by ProSeniors at 1-800-488-6070."
+      ],
+      "takeaway": "Before you sign up for any plan a salesperson recommends, a free OSHIIP call is the cheapest second opinion you'll get.",
+      "sources": [
+        { "label": "SHIP National Technical Assistance Center — Ohio", "url": "https://www.shiphelp.org/about-medicare/regional-ship-location/ohio" },
+        { "label": "CMS contact directory — OSHIIP", "url": "https://www.cms.gov/contacts/ohio-senior-health-insurance-information-program-oshiip/general-beneficiary-contact/1562171" },
+        { "label": "OSHIIP — Welcome to Medicare 2026 (PDF)", "url": "https://dam.assets.ohio.gov/image/upload/insurance.ohio.gov/Consumer/Medicare/OSHIIP_-_Welcome_to_Medicare_-_2026_1.pdf" }
+      ]
+    }
+  ]
+}
