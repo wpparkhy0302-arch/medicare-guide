@@ -6,12 +6,12 @@ Format: `- [ ] slug | working title | main search query`
 
 ## Done
 - [x] medicare-costs-2027 | Medicare Costs in 2027 | medicare costs 2027
+- [x] medicare-enrollment-january-march | What You Can Change Between January 1 and March 31 (MA OEP vs General Enrollment Period) | medicare advantage open enrollment period january march
+- [x] medigap-vs-medicare-advantage | Medigap vs Medicare Advantage: Which Fits You? | medigap vs medicare advantage
+- [x] irmaa-2027 | IRMAA 2027: Income Brackets, Surcharges and How to Appeal | irmaa brackets 2027
+- [x] part-d-out-of-pocket-cap | How the Part D $2,400 Cap and Prescription Payment Plan Work | medicare part d out of pocket maximum 2027
 
 ## Queue
-- [ ] medicare-enrollment-january-march | What You Can Change Between January 1 and March 31 (MA OEP vs General Enrollment Period) | medicare advantage open enrollment period january march
-- [ ] medigap-vs-medicare-advantage | Medigap vs Medicare Advantage: Which Fits You? | medigap vs medicare advantage
-- [ ] irmaa-2027 | IRMAA 2027: Income Brackets, Surcharges and How to Appeal | irmaa brackets 2027
-- [ ] part-d-out-of-pocket-cap | How the Part D $2,400 Cap and Prescription Payment Plan Work | medicare part d out of pocket maximum 2027
 - [ ] medicare-savings-programs-extra-help | Medicare Savings Programs and Extra Help: Who Qualifies and How to Apply | medicare savings program eligibility
 - [ ] delay-part-b-employer-coverage | Can You Delay Part B If You Have Employer Coverage at 65? | can i delay medicare part b if i have employer insurance
 - [ ] medicare-enrollment-mistakes-retirement | 5 Medicare Timing Mistakes When You Retire or Use COBRA | medicare and cobra
