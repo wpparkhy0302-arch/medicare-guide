@@ -3,8 +3,10 @@ interface Props {
   title: string;
   description?: string;
   noindex?: boolean;
+  image?: string;
+  ogType?: 'website' | 'article';
 }
-const { title, noindex = false, description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
+const { title, noindex = false, image = '/og/default.png', ogType = 'website', description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
 
 const orgSchema = JSON.stringify({
   "@context": "https://schema.org",
@@ -35,6 +37,19 @@ const orgSchema = JSON.stringify({
   <meta name="description" content={description} />
   <link rel="canonical" href={new URL(Astro.url.pathname.replace(/(.)\/$/, '$1'), Astro.site)} />
   {noindex && <meta name="robots" content="noindex, follow" />}
+  <meta property="og:site_name" content="US Medicare Guide" />
+  <meta property="og:type" content={ogType} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={new URL(Astro.url.pathname.replace(/(.)\/$/, '$1'), Astro.site)} />
+  <meta property="og:image" content={new URL(image, Astro.site)} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={new URL(image, Astro.site)} />
   <title>{title} | US Medicare Guide</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <!-- Google AdSense -->
