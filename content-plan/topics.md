@@ -14,12 +14,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] delay-part-b-employer-coverage | Can You Delay Part B If You Have Employer Coverage at 65? | can i delay medicare part b if i have employer insurance
 - [x] medicare-enrollment-mistakes-retirement | 5 Medicare Timing Mistakes When You Retire or Use COBRA | medicare and cobra
 - [x] medicare-special-enrollment-periods | Medicare Special Enrollment Periods: Every Situation Explained | medicare special enrollment period
+- [x] turning-65-medicare-checklist | Turning 65: A Step-by-Step Medicare Checklist | turning 65 medicare checklist
+- [x] medigap-plan-g-vs-plan-n | Medigap Plan G vs Plan N: Real Cost Comparison | plan g vs plan n
+- [x] switch-medicare-advantage-to-original | Switching from Medicare Advantage Back to Original Medicare | switch from medicare advantage to original medicare
+- [x] medicare-advantage-hmo-vs-ppo | Medicare Advantage HMO vs PPO: What's the Difference? | medicare advantage hmo vs ppo
 
 ## Queue
-- [ ] turning-65-medicare-checklist | Turning 65: A Step-by-Step Medicare Checklist | turning 65 medicare checklist
-- [ ] medigap-plan-g-vs-plan-n | Medigap Plan G vs Plan N: Real Cost Comparison | plan g vs plan n
-- [ ] switch-medicare-advantage-to-original | Switching from Medicare Advantage Back to Original Medicare | switch from medicare advantage to original medicare
-- [ ] medicare-advantage-hmo-vs-ppo | Medicare Advantage HMO vs PPO: What's the Difference? | medicare advantage hmo vs ppo
 - [ ] medicare-hearing-aids | Does Medicare Cover Hearing Aids? Your Options | does medicare cover hearing aids
 - [ ] medicare-vision-cataract | Medicare and Vision: Eye Exams, Glasses and Cataract Surgery | does medicare cover cataract surgery
 - [ ] medicare-skilled-nursing-facility | Medicare and Nursing Homes: What's Covered and What Isn't | does medicare pay for nursing home
