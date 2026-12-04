@@ -19,9 +19,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] switch-medicare-advantage-to-original | Switching from Medicare Advantage Back to Original Medicare | switch from medicare advantage to original medicare
 - [x] medicare-advantage-hmo-vs-ppo | Medicare Advantage HMO vs PPO: What's the Difference? | medicare advantage hmo vs ppo
 - [x] medicare-hearing-aids | Does Medicare Cover Hearing Aids? Your Options | does medicare cover hearing aids
+- [x] medicare-vision-cataract | Medicare and Vision: Eye Exams, Glasses and Cataract Surgery | does medicare cover cataract surgery
 
 ## Queue
-- [ ] medicare-vision-cataract | Medicare and Vision: Eye Exams, Glasses and Cataract Surgery | does medicare cover cataract surgery
 - [ ] medicare-skilled-nursing-facility | Medicare and Nursing Homes: What's Covered and What Isn't | does medicare pay for nursing home
 - [ ] medicare-home-health-care | Medicare Home Health Care: Eligibility and What's Covered | medicare home health care eligibility
 - [ ] what-medicare-doesnt-cover | 10 Things Medicare Doesn't Cover | what does medicare not cover
