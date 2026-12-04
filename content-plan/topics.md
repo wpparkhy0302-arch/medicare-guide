@@ -21,9 +21,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-hearing-aids | Does Medicare Cover Hearing Aids? Your Options | does medicare cover hearing aids
 - [x] medicare-vision-cataract | Medicare and Vision: Eye Exams, Glasses and Cataract Surgery | does medicare cover cataract surgery
 - [x] medicare-skilled-nursing-facility | Medicare and Nursing Homes: What's Covered and What Isn't | does medicare pay for nursing home
+- [x] medicare-home-health-care | Medicare Home Health Care: Eligibility and What's Covered | medicare home health care eligibility
 
 ## Queue
-- [ ] medicare-home-health-care | Medicare Home Health Care: Eligibility and What's Covered | medicare home health care eligibility
 - [ ] what-medicare-doesnt-cover | 10 Things Medicare Doesn't Cover | what does medicare not cover
 - [ ] medicare-appeal-denied-claim | How to Appeal a Denied Medicare Claim, Step by Step | how to appeal medicare denial
 - [ ] medicare-scams | Medicare Scam Calls and Texts: How to Spot and Report Them | medicare scam calls
