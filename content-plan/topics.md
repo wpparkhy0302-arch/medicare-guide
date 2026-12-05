@@ -22,8 +22,28 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-vision-cataract | Medicare and Vision: Eye Exams, Glasses and Cataract Surgery | does medicare cover cataract surgery
 - [x] medicare-skilled-nursing-facility | Medicare and Nursing Homes: What's Covered and What Isn't | does medicare pay for nursing home
 - [x] medicare-home-health-care | Medicare Home Health Care: Eligibility and What's Covered | medicare home health care eligibility
+- [x] what-medicare-doesnt-cover | 10 Things Medicare Doesn't Cover | what does medicare not cover
+- [x] medicare-appeal-denied-claim | How to Appeal a Denied Medicare Claim, Step by Step | how to appeal medicare denial
+- [x] medicare-scams | Medicare Scam Calls and Texts: How to Spot and Report Them | medicare scam calls
 
 ## Queue
-- [ ] what-medicare-doesnt-cover | 10 Things Medicare Doesn't Cover | what does medicare not cover
-- [ ] medicare-appeal-denied-claim | How to Appeal a Denied Medicare Claim, Step by Step | how to appeal medicare denial
-- [ ] medicare-scams | Medicare Scam Calls and Texts: How to Spot and Report Them | medicare scam calls
+
+## Proposed (needs approval — move to Queue to activate)
+- [ ] medicare-part-b-premium-deducted-social-security | How Your Part B Premium Is Taken From Social Security (and How to Pay If Not) | how is medicare part b premium paid
+- [ ] medicare-observation-status | Inpatient vs Observation Status: Why It Matters for Your Medicare Bill | medicare observation status vs inpatient
+- [ ] medicare-and-va-benefits | Do You Need Medicare If You Have VA Health Care? | do i need medicare if i have va benefits
+- [ ] medicare-and-tricare-for-life | TRICARE For Life and Medicare: How They Work Together | tricare for life medicare part b
+- [ ] medicare-and-hsa | Medicare and Your HSA: When to Stop Contributing | can i contribute to hsa after enrolling in medicare
+- [ ] medicare-under-65-disability | Medicare Under 65: Getting Coverage Through SSDI | medicare eligibility under 65 disability
+- [ ] medigap-open-enrollment-period | The Medigap Open Enrollment Period: Your One-Time Guaranteed Right | medigap open enrollment period
+- [ ] medicare-durable-medical-equipment | Does Medicare Cover Wheelchairs, Walkers and CPAP Machines? | does medicare cover durable medical equipment
+- [ ] medicare-hospice-benefit | The Medicare Hospice Benefit: Who Qualifies and What It Pays For | does medicare cover hospice care
+- [ ] medicare-ambulance-coverage | Does Medicare Cover Ambulance Rides? Emergency and Non-Emergency | does medicare cover ambulance
+- [ ] medicare-mental-health-coverage | Medicare Mental Health Coverage: Therapy, Counselors and Costs | does medicare cover therapy
+- [ ] medicare-moving-to-another-state | Moving to Another State on Medicare: What Happens to Your Plan | medicare moving to another state
+- [ ] medicare-spouse-younger-coverage | Retiring on Medicare When Your Spouse Is Younger Than 65 | health insurance for spouse under 65 when retiring
+- [ ] medicare-assignment-opt-out-doctors | Accepting Assignment vs Non-Participating Doctors: Excess Charges Explained | medicare excess charges
+- [ ] medicare-chiropractor-coverage | Does Medicare Cover Chiropractic Care? | does medicare cover chiropractor
+- [ ] medicare-premium-free-part-a-quarters | Premium-Free Part A: Work Credits, Spouse Rules and Buying In | how many quarters for free medicare part a
+- [ ] medicare-diabetes-supplies-insulin | Medicare and Diabetes: Insulin Costs, Test Strips and Monitors | does medicare cover continuous glucose monitors
+- [ ] medicare-replacement-card-number | Lost Medicare Card? How to Get a Replacement and Protect Your Number | how to get a replacement medicare card
