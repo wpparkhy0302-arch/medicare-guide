@@ -25,14 +25,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] what-medicare-doesnt-cover | 10 Things Medicare Doesn't Cover | what does medicare not cover
 - [x] medicare-appeal-denied-claim | How to Appeal a Denied Medicare Claim, Step by Step | how to appeal medicare denial
 - [x] medicare-scams | Medicare Scam Calls and Texts: How to Spot and Report Them | medicare scam calls
+- [x] medicare-part-b-premium-deducted-social-security | How Your Part B Premium Is Taken From Social Security (and How to Pay If Not) | how is medicare part b premium paid
+- [x] medicare-observation-status | Inpatient vs Observation Status: Why It Matters for Your Medicare Bill | medicare observation status vs inpatient
+- [x] medicare-and-va-benefits | Do You Need Medicare If You Have VA Health Care? | do i need medicare if i have va benefits
+- [x] medicare-and-tricare-for-life | TRICARE For Life and Medicare: How They Work Together | tricare for life medicare part b
 
 ## Queue
-
-## Proposed (needs approval — move to Queue to activate)
-- [ ] medicare-part-b-premium-deducted-social-security | How Your Part B Premium Is Taken From Social Security (and How to Pay If Not) | how is medicare part b premium paid
-- [ ] medicare-observation-status | Inpatient vs Observation Status: Why It Matters for Your Medicare Bill | medicare observation status vs inpatient
-- [ ] medicare-and-va-benefits | Do You Need Medicare If You Have VA Health Care? | do i need medicare if i have va benefits
-- [ ] medicare-and-tricare-for-life | TRICARE For Life and Medicare: How They Work Together | tricare for life medicare part b
 - [ ] medicare-and-hsa | Medicare and Your HSA: When to Stop Contributing | can i contribute to hsa after enrolling in medicare
 - [ ] medicare-under-65-disability | Medicare Under 65: Getting Coverage Through SSDI | medicare eligibility under 65 disability
 - [ ] medigap-open-enrollment-period | The Medigap Open Enrollment Period: Your One-Time Guaranteed Right | medigap open enrollment period
