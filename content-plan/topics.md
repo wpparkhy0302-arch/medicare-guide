@@ -29,12 +29,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-observation-status | Inpatient vs Observation Status: Why It Matters for Your Medicare Bill | medicare observation status vs inpatient
 - [x] medicare-and-va-benefits | Do You Need Medicare If You Have VA Health Care? | do i need medicare if i have va benefits
 - [x] medicare-and-tricare-for-life | TRICARE For Life and Medicare: How They Work Together | tricare for life medicare part b
+- [x] medicare-and-hsa | Medicare and Your HSA: When to Stop Contributing | can i contribute to hsa after enrolling in medicare
+- [x] medicare-under-65-disability | Medicare Under 65: Getting Coverage Through SSDI | medicare eligibility under 65 disability
+- [x] medigap-open-enrollment-period | The Medigap Open Enrollment Period: Your One-Time Guaranteed Right | medigap open enrollment period
+- [x] medicare-durable-medical-equipment | Does Medicare Cover Wheelchairs, Walkers and CPAP Machines? | does medicare cover durable medical equipment
 
 ## Queue
-- [ ] medicare-and-hsa | Medicare and Your HSA: When to Stop Contributing | can i contribute to hsa after enrolling in medicare
-- [ ] medicare-under-65-disability | Medicare Under 65: Getting Coverage Through SSDI | medicare eligibility under 65 disability
-- [ ] medigap-open-enrollment-period | The Medigap Open Enrollment Period: Your One-Time Guaranteed Right | medigap open enrollment period
-- [ ] medicare-durable-medical-equipment | Does Medicare Cover Wheelchairs, Walkers and CPAP Machines? | does medicare cover durable medical equipment
 - [ ] medicare-hospice-benefit | The Medicare Hospice Benefit: Who Qualifies and What It Pays For | does medicare cover hospice care
 - [ ] medicare-ambulance-coverage | Does Medicare Cover Ambulance Rides? Emergency and Non-Emergency | does medicare cover ambulance
 - [ ] medicare-mental-health-coverage | Medicare Mental Health Coverage: Therapy, Counselors and Costs | does medicare cover therapy
