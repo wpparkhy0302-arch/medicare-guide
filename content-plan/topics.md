@@ -33,9 +33,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-under-65-disability | Medicare Under 65: Getting Coverage Through SSDI | medicare eligibility under 65 disability
 - [x] medigap-open-enrollment-period | The Medigap Open Enrollment Period: Your One-Time Guaranteed Right | medigap open enrollment period
 - [x] medicare-durable-medical-equipment | Does Medicare Cover Wheelchairs, Walkers and CPAP Machines? | does medicare cover durable medical equipment
+- [x] medicare-hospice-benefit | The Medicare Hospice Benefit: Who Qualifies and What It Pays For | does medicare cover hospice care
 
 ## Queue
-- [ ] medicare-hospice-benefit | The Medicare Hospice Benefit: Who Qualifies and What It Pays For | does medicare cover hospice care
 - [ ] medicare-ambulance-coverage | Does Medicare Cover Ambulance Rides? Emergency and Non-Emergency | does medicare cover ambulance
 - [ ] medicare-mental-health-coverage | Medicare Mental Health Coverage: Therapy, Counselors and Costs | does medicare cover therapy
 - [ ] medicare-moving-to-another-state | Moving to Another State on Medicare: What Happens to Your Plan | medicare moving to another state
