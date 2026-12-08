@@ -36,9 +36,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-hospice-benefit | The Medicare Hospice Benefit: Who Qualifies and What It Pays For | does medicare cover hospice care
 - [x] medicare-ambulance-coverage | Does Medicare Cover Ambulance Rides? Emergency and Non-Emergency | does medicare cover ambulance
 - [x] medicare-mental-health-coverage | Medicare Mental Health Coverage: Therapy, Counselors and Costs | does medicare cover therapy
+- [x] medicare-moving-to-another-state | Moving to Another State on Medicare: What Happens to Your Plan | medicare moving to another state
 
 ## Queue
-- [ ] medicare-moving-to-another-state | Moving to Another State on Medicare: What Happens to Your Plan | medicare moving to another state
 - [ ] medicare-spouse-younger-coverage | Retiring on Medicare When Your Spouse Is Younger Than 65 | health insurance for spouse under 65 when retiring
 - [ ] medicare-assignment-opt-out-doctors | Accepting Assignment vs Non-Participating Doctors: Excess Charges Explained | medicare excess charges
 - [ ] medicare-chiropractor-coverage | Does Medicare Cover Chiropractic Care? | does medicare cover chiropractor
