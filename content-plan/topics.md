@@ -38,9 +38,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-mental-health-coverage | Medicare Mental Health Coverage: Therapy, Counselors and Costs | does medicare cover therapy
 - [x] medicare-moving-to-another-state | Moving to Another State on Medicare: What Happens to Your Plan | medicare moving to another state
 - [x] medicare-spouse-younger-coverage | Retiring on Medicare When Your Spouse Is Younger Than 65 | health insurance for spouse under 65 when retiring
+- [x] medicare-assignment-opt-out-doctors | Accepting Assignment vs Non-Participating Doctors: Excess Charges Explained | medicare excess charges
 
 ## Queue
-- [ ] medicare-assignment-opt-out-doctors | Accepting Assignment vs Non-Participating Doctors: Excess Charges Explained | medicare excess charges
 - [ ] medicare-chiropractor-coverage | Does Medicare Cover Chiropractic Care? | does medicare cover chiropractor
 - [ ] medicare-premium-free-part-a-quarters | Premium-Free Part A: Work Credits, Spouse Rules and Buying In | how many quarters for free medicare part a
 - [ ] medicare-diabetes-supplies-insulin | Medicare and Diabetes: Insulin Costs, Test Strips and Monitors | does medicare cover continuous glucose monitors
