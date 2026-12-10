@@ -41,7 +41,27 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-assignment-opt-out-doctors | Accepting Assignment vs Non-Participating Doctors: Excess Charges Explained | medicare excess charges
 - [x] medicare-chiropractor-coverage | Does Medicare Cover Chiropractic Care? | does medicare cover chiropractor
 - [x] medicare-premium-free-part-a-quarters | Premium-Free Part A: Work Credits, Spouse Rules and Buying In | how many quarters for free medicare part a
+- [x] medicare-diabetes-supplies-insulin | Medicare and Diabetes: Insulin Costs, Test Strips and Monitors | does medicare cover continuous glucose monitors
+- [x] medicare-replacement-card-number | Lost Medicare Card? How to Get a Replacement and Protect Your Number | how to get a replacement medicare card
 
 ## Queue
-- [ ] medicare-diabetes-supplies-insulin | Medicare and Diabetes: Insulin Costs, Test Strips and Monitors | does medicare cover continuous glucose monitors
-- [ ] medicare-replacement-card-number | Lost Medicare Card? How to Get a Replacement and Protect Your Number | how to get a replacement medicare card
+
+## Proposed (needs approval — move to Queue to activate)
+- [ ] medicare-colonoscopy-coverage | Does Medicare Cover Colonoscopies? Screening vs Diagnostic Costs | does medicare cover colonoscopy
+- [ ] medicare-physical-therapy | Medicare and Physical Therapy: Coverage, Costs and Visit Rules | does medicare cover physical therapy
+- [ ] medicare-telehealth-coverage | Medicare Telehealth: Which Virtual Visits Are Covered | does medicare cover telehealth visits
+- [ ] medicare-annual-wellness-visit | Medicare Annual Wellness Visit vs a Physical: What's Free | what is included in medicare annual wellness visit
+- [ ] medicare-vaccines-shingles-rsv | Medicare and Vaccines: Shingles, RSV, Flu and Pneumonia Shots | does medicare cover shingles vaccine
+- [ ] medicare-esrd-kidney-dialysis | Medicare for Kidney Failure: ESRD Eligibility and Dialysis Costs | medicare esrd eligibility
+- [ ] medicare-travel-outside-us | Does Medicare Cover You Outside the U.S.? Travel and Living Abroad | does medicare cover me when i travel abroad
+- [ ] medicare-cardiac-pulmonary-rehab | Does Medicare Cover Cardiac and Pulmonary Rehab? | does medicare cover cardiac rehab
+- [ ] medicare-mammograms-cancer-screenings | Medicare Cancer Screenings: Mammograms, Pap Tests and Lung Scans | does medicare cover mammograms
+- [ ] medicare-weight-loss-drugs | Does Medicare Cover Weight-Loss Drugs Like Wegovy and Zepbound? | does medicare cover weight loss drugs
+- [ ] medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: How D-SNPs Work | what is a dual eligible special needs plan
+- [ ] medicare-primary-or-secondary-employer | Does Medicare Pay First or Second With Employer Coverage? | does medicare pay first or second
+- [ ] medicare-help-parent-authorization | Helping a Parent With Medicare: Forms to Let You Call on Their Behalf | how to talk to medicare on behalf of a parent
+- [ ] medicare-blood-work-lab-tests | Does Medicare Cover Blood Work and Lab Tests? | does medicare cover blood work
+- [ ] medicare-gym-membership-silversneakers | Does Medicare Cover Gym Memberships? SilverSneakers and Fitness Benefits | does medicare cover gym membership
+- [ ] medicare-chemotherapy-cancer-costs | Medicare and Cancer Treatment: Chemotherapy and Radiation Costs | does medicare cover chemotherapy
+- [ ] medicare-retiree-health-plan | Retiree Health Insurance and Medicare: Do You Still Need Part B? | do i need part b if i have retiree insurance
+- [ ] medigap-switching-plans | Can You Switch Medigap Plans Anytime? Underwriting and Your Rights | can i change medigap plans anytime
