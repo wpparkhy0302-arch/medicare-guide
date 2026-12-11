@@ -43,14 +43,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-premium-free-part-a-quarters | Premium-Free Part A: Work Credits, Spouse Rules and Buying In | how many quarters for free medicare part a
 - [x] medicare-diabetes-supplies-insulin | Medicare and Diabetes: Insulin Costs, Test Strips and Monitors | does medicare cover continuous glucose monitors
 - [x] medicare-replacement-card-number | Lost Medicare Card? How to Get a Replacement and Protect Your Number | how to get a replacement medicare card
+- [x] medicare-colonoscopy-coverage | Does Medicare Cover Colonoscopies? Screening vs Diagnostic Costs | does medicare cover colonoscopy
+- [x] medicare-physical-therapy | Medicare and Physical Therapy: Coverage, Costs and Visit Rules | does medicare cover physical therapy
+- [x] medicare-telehealth-coverage | Medicare Telehealth: Which Virtual Visits Are Covered | does medicare cover telehealth visits
+- [x] medicare-annual-wellness-visit | Medicare Annual Wellness Visit vs a Physical: What's Free | what is included in medicare annual wellness visit
 
 ## Queue
-
-## Proposed (needs approval — move to Queue to activate)
-- [ ] medicare-colonoscopy-coverage | Does Medicare Cover Colonoscopies? Screening vs Diagnostic Costs | does medicare cover colonoscopy
-- [ ] medicare-physical-therapy | Medicare and Physical Therapy: Coverage, Costs and Visit Rules | does medicare cover physical therapy
-- [ ] medicare-telehealth-coverage | Medicare Telehealth: Which Virtual Visits Are Covered | does medicare cover telehealth visits
-- [ ] medicare-annual-wellness-visit | Medicare Annual Wellness Visit vs a Physical: What's Free | what is included in medicare annual wellness visit
 - [ ] medicare-vaccines-shingles-rsv | Medicare and Vaccines: Shingles, RSV, Flu and Pneumonia Shots | does medicare cover shingles vaccine
 - [ ] medicare-esrd-kidney-dialysis | Medicare for Kidney Failure: ESRD Eligibility and Dialysis Costs | medicare esrd eligibility
 - [ ] medicare-travel-outside-us | Does Medicare Cover You Outside the U.S.? Travel and Living Abroad | does medicare cover me when i travel abroad
