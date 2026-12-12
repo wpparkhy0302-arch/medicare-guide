@@ -48,9 +48,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-telehealth-coverage | Medicare Telehealth: Which Virtual Visits Are Covered | does medicare cover telehealth visits
 - [x] medicare-annual-wellness-visit | Medicare Annual Wellness Visit vs a Physical: What's Free | what is included in medicare annual wellness visit
 - [x] medicare-vaccines-shingles-rsv | Medicare and Vaccines: Shingles, RSV, Flu and Pneumonia Shots | does medicare cover shingles vaccine
+- [x] medicare-esrd-kidney-dialysis | Medicare for Kidney Failure: ESRD Eligibility and Dialysis Costs | medicare esrd eligibility
 
 ## Queue
-- [ ] medicare-esrd-kidney-dialysis | Medicare for Kidney Failure: ESRD Eligibility and Dialysis Costs | medicare esrd eligibility
 - [ ] medicare-travel-outside-us | Does Medicare Cover You Outside the U.S.? Travel and Living Abroad | does medicare cover me when i travel abroad
 - [ ] medicare-cardiac-pulmonary-rehab | Does Medicare Cover Cardiac and Pulmonary Rehab? | does medicare cover cardiac rehab
 - [ ] medicare-mammograms-cancer-screenings | Medicare Cancer Screenings: Mammograms, Pap Tests and Lung Scans | does medicare cover mammograms
