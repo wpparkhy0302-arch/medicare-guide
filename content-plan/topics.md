@@ -50,9 +50,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-vaccines-shingles-rsv | Medicare and Vaccines: Shingles, RSV, Flu and Pneumonia Shots | does medicare cover shingles vaccine
 - [x] medicare-esrd-kidney-dialysis | Medicare for Kidney Failure: ESRD Eligibility and Dialysis Costs | medicare esrd eligibility
 - [x] medicare-travel-outside-us | Does Medicare Cover You Outside the U.S.? Travel and Living Abroad | does medicare cover me when i travel abroad
+- [x] medicare-cardiac-pulmonary-rehab | Does Medicare Cover Cardiac and Pulmonary Rehab? | does medicare cover cardiac rehab
 
 ## Queue
-- [ ] medicare-cardiac-pulmonary-rehab | Does Medicare Cover Cardiac and Pulmonary Rehab? | does medicare cover cardiac rehab
 - [ ] medicare-mammograms-cancer-screenings | Medicare Cancer Screenings: Mammograms, Pap Tests and Lung Scans | does medicare cover mammograms
 - [ ] medicare-weight-loss-drugs | Does Medicare Cover Weight-Loss Drugs Like Wegovy and Zepbound? | does medicare cover weight loss drugs
 - [ ] medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: How D-SNPs Work | what is a dual eligible special needs plan
