@@ -54,9 +54,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-mammograms-cancer-screenings | Medicare Cancer Screenings: Mammograms, Pap Tests and Lung Scans | does medicare cover mammograms
 - [x] medicare-weight-loss-drugs | Does Medicare Cover Weight-Loss Drugs Like Wegovy and Zepbound? | does medicare cover weight loss drugs
 - [x] medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: How D-SNPs Work | what is a dual eligible special needs plan
+- [x] medicare-primary-or-secondary-employer | Does Medicare Pay First or Second With Employer Coverage? | does medicare pay first or second
 
 ## Queue
-- [ ] medicare-primary-or-secondary-employer | Does Medicare Pay First or Second With Employer Coverage? | does medicare pay first or second
 - [ ] medicare-help-parent-authorization | Helping a Parent With Medicare: Forms to Let You Call on Their Behalf | how to talk to medicare on behalf of a parent
 - [ ] medicare-blood-work-lab-tests | Does Medicare Cover Blood Work and Lab Tests? | does medicare cover blood work
 - [ ] medicare-gym-membership-silversneakers | Does Medicare Cover Gym Memberships? SilverSneakers and Fitness Benefits | does medicare cover gym membership
