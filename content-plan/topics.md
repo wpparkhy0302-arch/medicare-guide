@@ -52,9 +52,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-travel-outside-us | Does Medicare Cover You Outside the U.S.? Travel and Living Abroad | does medicare cover me when i travel abroad
 - [x] medicare-cardiac-pulmonary-rehab | Does Medicare Cover Cardiac and Pulmonary Rehab? | does medicare cover cardiac rehab
 - [x] medicare-mammograms-cancer-screenings | Medicare Cancer Screenings: Mammograms, Pap Tests and Lung Scans | does medicare cover mammograms
+- [x] medicare-weight-loss-drugs | Does Medicare Cover Weight-Loss Drugs Like Wegovy and Zepbound? | does medicare cover weight loss drugs
 
 ## Queue
-- [ ] medicare-weight-loss-drugs | Does Medicare Cover Weight-Loss Drugs Like Wegovy and Zepbound? | does medicare cover weight loss drugs
 - [ ] medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: How D-SNPs Work | what is a dual eligible special needs plan
 - [ ] medicare-primary-or-secondary-employer | Does Medicare Pay First or Second With Employer Coverage? | does medicare pay first or second
 - [ ] medicare-help-parent-authorization | Helping a Parent With Medicare: Forms to Let You Call on Their Behalf | how to talk to medicare on behalf of a parent
