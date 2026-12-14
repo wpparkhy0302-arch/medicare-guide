@@ -56,10 +56,10 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: How D-SNPs Work | what is a dual eligible special needs plan
 - [x] medicare-primary-or-secondary-employer | Does Medicare Pay First or Second With Employer Coverage? | does medicare pay first or second
 
+- [x] medicare-help-parent-authorization | Helping a Parent With Medicare: Forms to Let You Call on Their Behalf | how to talk to medicare on behalf of a parent
+- [x] medicare-blood-work-lab-tests | Does Medicare Cover Blood Work and Lab Tests? | does medicare cover blood work
+- [x] medicare-gym-membership-silversneakers | Does Medicare Cover Gym Memberships? SilverSneakers and Fitness Benefits | does medicare cover gym membership
+- [x] medicare-chemotherapy-cancer-costs | Medicare and Cancer Treatment: Chemotherapy and Radiation Costs | does medicare cover chemotherapy
 ## Queue
-- [ ] medicare-help-parent-authorization | Helping a Parent With Medicare: Forms to Let You Call on Their Behalf | how to talk to medicare on behalf of a parent
-- [ ] medicare-blood-work-lab-tests | Does Medicare Cover Blood Work and Lab Tests? | does medicare cover blood work
-- [ ] medicare-gym-membership-silversneakers | Does Medicare Cover Gym Memberships? SilverSneakers and Fitness Benefits | does medicare cover gym membership
-- [ ] medicare-chemotherapy-cancer-costs | Medicare and Cancer Treatment: Chemotherapy and Radiation Costs | does medicare cover chemotherapy
 - [ ] medicare-retiree-health-plan | Retiree Health Insurance and Medicare: Do You Still Need Part B? | do i need part b if i have retiree insurance
 - [ ] medigap-switching-plans | Can You Switch Medigap Plans Anytime? Underwriting and Your Rights | can i change medigap plans anytime
