@@ -60,6 +60,29 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-blood-work-lab-tests | Does Medicare Cover Blood Work and Lab Tests? | does medicare cover blood work
 - [x] medicare-gym-membership-silversneakers | Does Medicare Cover Gym Memberships? SilverSneakers and Fitness Benefits | does medicare cover gym membership
 - [x] medicare-chemotherapy-cancer-costs | Medicare and Cancer Treatment: Chemotherapy and Radiation Costs | does medicare cover chemotherapy
+- [x] medicare-retiree-health-plan | Retiree Health Insurance and Medicare: Do You Still Need Part B? | do i need part b if i have retiree insurance
+- [x] medigap-switching-plans | Can You Switch Medigap Plans Anytime? Underwriting and Your Rights | can i change medigap plans anytime
+
 ## Queue
-- [ ] medicare-retiree-health-plan | Retiree Health Insurance and Medicare: Do You Still Need Part B? | do i need part b if i have retiree insurance
-- [ ] medigap-switching-plans | Can You Switch Medigap Plans Anytime? Underwriting and Your Rights | can i change medigap plans anytime
+
+## Proposed (needs approval — move to Queue to activate)
+- [ ] medicare-part-b-giveback | Part B Giveback Plans: How Medicare Advantage Premium Reductions Work | what is a part b giveback plan
+- [ ] medicare-advantage-flex-card-otc | Medicare Advantage Flex Cards and OTC Allowances: What's Real | medicare flex card
+- [ ] medicare-advantage-prior-authorization | Medicare Advantage Prior Authorization: What It Is and How to Appeal | medicare advantage prior authorization
+- [ ] medicare-memory-care-dementia | Does Medicare Pay for Memory Care or Dementia Care? | does medicare pay for memory care
+- [ ] medicare-assisted-living | Does Medicare Pay for Assisted Living? | does medicare pay for assisted living
+- [ ] medicare-knee-hip-replacement | Medicare and Knee or Hip Replacement: What You'll Pay | does medicare cover knee replacement
+- [ ] medicare-mri-ct-scans | Does Medicare Cover MRIs and CT Scans? | does medicare cover mri
+- [ ] medicare-outpatient-surgery-costs | Outpatient Surgery on Medicare: Hospital vs Surgery Center Costs | medicare outpatient surgery cost
+- [ ] medicare-inpatient-rehab-facility | Medicare and Inpatient Rehab After a Stroke or Surgery | does medicare cover inpatient rehab
+- [ ] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
+- [ ] medicare-podiatry-foot-care | Does Medicare Cover Podiatry and Routine Foot Care? | does medicare cover podiatrist
+- [ ] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
+- [ ] medicare-acupuncture | Does Medicare Cover Acupuncture for Back Pain? | does medicare cover acupuncture
+- [ ] medicare-bone-density-test | Does Medicare Cover Bone Density Scans? | does medicare cover bone density test
+- [ ] medicare-second-opinion | Does Medicare Pay for a Second Opinion Before Surgery? | does medicare cover second opinion
+- [ ] medicare-advance-beneficiary-notice | What Is a Medicare Advance Beneficiary Notice (ABN)? | medicare advance beneficiary notice
+- [ ] medicare-summary-notice-explained | How to Read Your Medicare Summary Notice | how to read medicare summary notice
+- [ ] medicare-benefit-period-explained | Medicare Benefit Periods: Why You Can Owe the Part A Deductible Twice | what is a medicare benefit period
+- [ ] medicare-after-spouse-dies | What Happens to Your Medicare When Your Spouse Dies | medicare after spouse dies
+- [ ] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
