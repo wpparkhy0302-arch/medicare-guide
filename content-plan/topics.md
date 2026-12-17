@@ -67,9 +67,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-advantage-prior-authorization | Medicare Advantage Prior Authorization: What It Is and How to Appeal | medicare advantage prior authorization
 - [x] medicare-memory-care-dementia | Does Medicare Pay for Memory Care or Dementia Care? | does medicare pay for memory care
 - [x] medicare-assisted-living | Does Medicare Pay for Assisted Living? | does medicare pay for assisted living
+- [x] medicare-knee-hip-replacement | Medicare and Knee or Hip Replacement: What You'll Pay | does medicare cover knee replacement
 
 ## Queue
-- [ ] medicare-knee-hip-replacement | Medicare and Knee or Hip Replacement: What You'll Pay | does medicare cover knee replacement
 - [ ] medicare-mri-ct-scans | Does Medicare Cover MRIs and CT Scans? | does medicare cover mri
 - [ ] medicare-outpatient-surgery-costs | Outpatient Surgery on Medicare: Hospital vs Surgery Center Costs | medicare outpatient surgery cost
 - [ ] medicare-inpatient-rehab-facility | Medicare and Inpatient Rehab After a Stroke or Surgery | does medicare cover inpatient rehab
