@@ -66,12 +66,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-advantage-flex-card-otc | Medicare Advantage Flex Cards and OTC Allowances: What's Real | medicare flex card
 - [x] medicare-advantage-prior-authorization | Medicare Advantage Prior Authorization: What It Is and How to Appeal | medicare advantage prior authorization
 - [x] medicare-memory-care-dementia | Does Medicare Pay for Memory Care or Dementia Care? | does medicare pay for memory care
+- [x] medicare-assisted-living | Does Medicare Pay for Assisted Living? | does medicare pay for assisted living
+- [x] medicare-knee-hip-replacement | Medicare and Knee or Hip Replacement: What You'll Pay | does medicare cover knee replacement
+- [x] medicare-mri-ct-scans | Does Medicare Cover MRIs and CT Scans? | does medicare cover mri
+- [x] medicare-outpatient-surgery-costs | Outpatient Surgery on Medicare: Hospital vs Surgery Center Costs | medicare outpatient surgery cost
 
 ## Queue
-- [ ] medicare-assisted-living | Does Medicare Pay for Assisted Living? | does medicare pay for assisted living
-- [ ] medicare-knee-hip-replacement | Medicare and Knee or Hip Replacement: What You'll Pay | does medicare cover knee replacement
-- [ ] medicare-mri-ct-scans | Does Medicare Cover MRIs and CT Scans? | does medicare cover mri
-- [ ] medicare-outpatient-surgery-costs | Outpatient Surgery on Medicare: Hospital vs Surgery Center Costs | medicare outpatient surgery cost
 - [ ] medicare-inpatient-rehab-facility | Medicare and Inpatient Rehab After a Stroke or Surgery | does medicare cover inpatient rehab
 - [ ] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
 - [ ] medicare-podiatry-foot-care | Does Medicare Cover Podiatry and Routine Foot Care? | does medicare cover podiatrist
