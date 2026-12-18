@@ -71,9 +71,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-mri-ct-scans | Does Medicare Cover MRIs and CT Scans? | does medicare cover mri
 - [x] medicare-outpatient-surgery-costs | Outpatient Surgery on Medicare: Hospital vs Surgery Center Costs | medicare outpatient surgery cost
 - [x] medicare-inpatient-rehab-facility | Medicare and Inpatient Rehab After a Stroke or Surgery | does medicare cover inpatient rehab
+- [x] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
 
 ## Queue
-- [ ] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
 - [ ] medicare-podiatry-foot-care | Does Medicare Cover Podiatry and Routine Foot Care? | does medicare cover podiatrist
 - [ ] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
 - [ ] medicare-acupuncture | Does Medicare Cover Acupuncture for Back Pain? | does medicare cover acupuncture
