@@ -73,9 +73,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-inpatient-rehab-facility | Medicare and Inpatient Rehab After a Stroke or Surgery | does medicare cover inpatient rehab
 - [x] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
 - [x] medicare-podiatry-foot-care | Does Medicare Cover Podiatry and Routine Foot Care? | does medicare cover podiatrist
+- [x] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
 
 ## Queue
-- [ ] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
 - [ ] medicare-acupuncture | Does Medicare Cover Acupuncture for Back Pain? | does medicare cover acupuncture
 - [ ] medicare-bone-density-test | Does Medicare Cover Bone Density Scans? | does medicare cover bone density test
 - [ ] medicare-second-opinion | Does Medicare Pay for a Second Opinion Before Surgery? | does medicare cover second opinion
