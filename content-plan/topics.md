@@ -5,6 +5,7 @@ Add, remove or reorder lines freely — the job only reads this file.
 Format: `- [ ] slug | working title | main search query`
 
 ## Done
+- [x] medicare-advance-beneficiary-notice | What Is a Medicare Advance Beneficiary Notice (ABN)? | medicare advance beneficiary notice
 - [x] medicare-second-opinion | Does Medicare Pay for a Second Opinion Before Surgery? | does medicare cover second opinion
 - [x] medicare-bone-density-test | Does Medicare Cover Bone Density Scans? | does medicare cover bone density test
 - [x] medicare-acupuncture | Does Medicare Cover Acupuncture for Back Pain? | does medicare cover acupuncture
@@ -79,7 +80,6 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
 
 ## Queue
-- [ ] medicare-advance-beneficiary-notice | What Is a Medicare Advance Beneficiary Notice (ABN)? | medicare advance beneficiary notice
 - [ ] medicare-summary-notice-explained | How to Read Your Medicare Summary Notice | how to read medicare summary notice
 - [ ] medicare-benefit-period-explained | Medicare Benefit Periods: Why You Can Owe the Part A Deductible Twice | what is a medicare benefit period
 - [ ] medicare-after-spouse-dies | What Happens to Your Medicare When Your Spouse Dies | medicare after spouse dies
