@@ -78,9 +78,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-urgent-care-vs-er | Urgent Care vs the ER on Medicare: What Each Visit Costs | does medicare cover urgent care
 - [x] medicare-podiatry-foot-care | Does Medicare Cover Podiatry and Routine Foot Care? | does medicare cover podiatrist
 - [x] medicare-dermatology-skin-checks | Does Medicare Cover Dermatology and Skin Cancer Checks? | does medicare cover dermatologist
+- [x] medicare-summary-notice-explained | How to Read Your Medicare Summary Notice | how to read medicare summary notice
 
 ## Queue
-- [ ] medicare-summary-notice-explained | How to Read Your Medicare Summary Notice | how to read medicare summary notice
 - [ ] medicare-benefit-period-explained | Medicare Benefit Periods: Why You Can Owe the Part A Deductible Twice | what is a medicare benefit period
 - [ ] medicare-after-spouse-dies | What Happens to Your Medicare When Your Spouse Dies | medicare after spouse dies
 - [ ] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
