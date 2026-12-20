@@ -81,6 +81,6 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-summary-notice-explained | How to Read Your Medicare Summary Notice | how to read medicare summary notice
 - [x] medicare-benefit-period-explained | Medicare Benefit Periods: Why You Can Owe the Part A Deductible Twice | what is a medicare benefit period
 - [x] medicare-after-spouse-dies | What Happens to Your Medicare When Your Spouse Dies | medicare after spouse dies
+- [x] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
 
 ## Queue
-- [ ] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
