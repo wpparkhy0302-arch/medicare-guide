@@ -84,3 +84,25 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
 
 ## Queue
+
+## Proposed (needs approval — move to Queue to activate)
+- [ ] medicare-premiums-tax-deductible | Are Medicare Premiums Tax Deductible? Retirees and the Self-Employed | are medicare premiums tax deductible
+- [ ] marketplace-to-medicare-at-65 | Moving From a Marketplace (ACA) Plan to Medicare at 65 | when to cancel marketplace plan when turning 65
+- [ ] medicare-advantage-plan-ending | Your Medicare Advantage Plan Is Ending or Leaving Your County: What to Do | what happens if my medicare advantage plan is discontinued
+- [ ] medicare-part-d-drug-not-covered | Part D Won't Cover Your Drug? Exceptions, Step Therapy and Appeals | medicare part d drug not covered what to do
+- [ ] medicare-divorced-spouse-benefits | Medicare After Divorce: Using an Ex-Spouse's Work Record | can i get medicare on my ex husband's record
+- [ ] medicare-pay-family-caregiver | Does Medicare Pay Family Members to Be Caregivers? | does medicare pay family caregivers
+- [ ] medicare-transportation-doctor-appointments | Does Medicare Cover Rides to the Doctor? | does medicare cover transportation to doctor appointments
+- [ ] medicare-lift-chair | Does Medicare Cover Lift Chairs? What It Pays For and What It Doesn't | does medicare pay for lift chairs
+- [ ] medicare-walk-in-tubs-grab-bars | Does Medicare Cover Walk-In Tubs, Shower Chairs and Grab Bars? | does medicare pay for walk in tubs
+- [ ] medicare-medical-alert-systems | Does Medicare Cover Medical Alert Systems? | does medicare cover medical alert systems
+- [ ] medicare-incontinence-supplies | Does Medicare Cover Adult Diapers and Incontinence Supplies? | does medicare cover incontinence supplies
+- [ ] medicare-home-oxygen-concentrator | Medicare and Home Oxygen: Portable Concentrators and Rental Rules | does medicare cover portable oxygen concentrators
+- [ ] medicare-sleep-study | Does Medicare Cover Sleep Studies? Home Tests vs Sleep Labs | does medicare cover sleep study
+- [ ] medicare-macular-degeneration-eye-injections | Medicare and Macular Degeneration: Eye Injections and Costs | does medicare cover eye injections for macular degeneration
+- [ ] medicare-knee-injections | Does Medicare Cover Knee Injections? Cortisone and Gel Shots | does medicare cover gel injections for knees
+- [ ] medicare-compression-garments-lymphedema | Does Medicare Cover Compression Stockings? The Lymphedema Rule | does medicare cover compression stockings
+- [ ] medicare-pacemaker-heart-procedures | Does Medicare Cover Pacemakers and Heart Stents? | does medicare cover pacemaker surgery
+- [ ] medicare-allergy-testing-shots | Does Medicare Cover Allergy Testing and Allergy Shots? | does medicare cover allergy testing
+- [ ] medicare-blood-pressure-monitor | Does Medicare Cover Blood Pressure Monitors for Home Use? | does medicare cover blood pressure monitors
+- [ ] medicare-agent-broker-questions | Medicare Agents and Brokers: How They're Paid and What to Ask | how do medicare agents get paid
