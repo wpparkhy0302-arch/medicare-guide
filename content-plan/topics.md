@@ -82,11 +82,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-benefit-period-explained | Medicare Benefit Periods: Why You Can Owe the Part A Deductible Twice | what is a medicare benefit period
 - [x] medicare-after-spouse-dies | What Happens to Your Medicare When Your Spouse Dies | medicare after spouse dies
 - [x] medicare-cancel-part-b | How to Drop Medicare Part B (and When You Shouldn't) | how to cancel medicare part b
+- [x] medicare-premiums-tax-deductible | Are Medicare Premiums Tax Deductible? Retirees and the Self-Employed | are medicare premiums tax deductible
 
 ## Queue
-
-## Proposed (needs approval — move to Queue to activate)
-- [ ] medicare-premiums-tax-deductible | Are Medicare Premiums Tax Deductible? Retirees and the Self-Employed | are medicare premiums tax deductible
 - [ ] marketplace-to-medicare-at-65 | Moving From a Marketplace (ACA) Plan to Medicare at 65 | when to cancel marketplace plan when turning 65
 - [ ] medicare-advantage-plan-ending | Your Medicare Advantage Plan Is Ending or Leaving Your County: What to Do | what happens if my medicare advantage plan is discontinued
 - [ ] medicare-part-d-drug-not-covered | Part D Won't Cover Your Drug? Exceptions, Step Therapy and Appeals | medicare part d drug not covered what to do
