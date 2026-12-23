@@ -90,12 +90,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-pay-family-caregiver | Does Medicare Pay Family Members to Be Caregivers? | does medicare pay family caregivers
 - [x] medicare-transportation-doctor-appointments | Does Medicare Cover Rides to the Doctor? | does medicare cover transportation to doctor appointments
 - [x] medicare-lift-chair | Does Medicare Cover Lift Chairs? What It Pays For and What It Doesn't | does medicare pay for lift chairs
+- [x] medicare-walk-in-tubs-grab-bars | Does Medicare Cover Walk-In Tubs, Shower Chairs and Grab Bars? | does medicare pay for walk in tubs
+- [x] medicare-medical-alert-systems | Does Medicare Cover Medical Alert Systems? | does medicare cover medical alert systems
+- [x] medicare-incontinence-supplies | Does Medicare Cover Adult Diapers and Incontinence Supplies? | does medicare cover incontinence supplies
+- [x] medicare-home-oxygen-concentrator | Medicare and Home Oxygen: Portable Concentrators and Rental Rules | does medicare cover portable oxygen concentrators
 
 ## Queue
-- [ ] medicare-walk-in-tubs-grab-bars | Does Medicare Cover Walk-In Tubs, Shower Chairs and Grab Bars? | does medicare pay for walk in tubs
-- [ ] medicare-medical-alert-systems | Does Medicare Cover Medical Alert Systems? | does medicare cover medical alert systems
-- [ ] medicare-incontinence-supplies | Does Medicare Cover Adult Diapers and Incontinence Supplies? | does medicare cover incontinence supplies
-- [ ] medicare-home-oxygen-concentrator | Medicare and Home Oxygen: Portable Concentrators and Rental Rules | does medicare cover portable oxygen concentrators
 - [ ] medicare-sleep-study | Does Medicare Cover Sleep Studies? Home Tests vs Sleep Labs | does medicare cover sleep study
 - [ ] medicare-macular-degeneration-eye-injections | Medicare and Macular Degeneration: Eye Injections and Costs | does medicare cover eye injections for macular degeneration
 - [ ] medicare-knee-injections | Does Medicare Cover Knee Injections? Cortisone and Gel Shots | does medicare cover gel injections for knees
