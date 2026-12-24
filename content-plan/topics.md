@@ -94,12 +94,12 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-medical-alert-systems | Does Medicare Cover Medical Alert Systems? | does medicare cover medical alert systems
 - [x] medicare-incontinence-supplies | Does Medicare Cover Adult Diapers and Incontinence Supplies? | does medicare cover incontinence supplies
 - [x] medicare-home-oxygen-concentrator | Medicare and Home Oxygen: Portable Concentrators and Rental Rules | does medicare cover portable oxygen concentrators
+- [x] medicare-sleep-study | Does Medicare Cover Sleep Studies? Home Tests vs Sleep Labs | does medicare cover sleep study
+- [x] medicare-macular-degeneration-eye-injections | Medicare and Macular Degeneration: Eye Injections and Costs | does medicare cover eye injections for macular degeneration
+- [x] medicare-knee-injections | Does Medicare Cover Knee Injections? Cortisone and Gel Shots | does medicare cover gel injections for knees
+- [x] medicare-compression-garments-lymphedema | Does Medicare Cover Compression Stockings? The Lymphedema Rule | does medicare cover compression stockings
 
 ## Queue
-- [ ] medicare-sleep-study | Does Medicare Cover Sleep Studies? Home Tests vs Sleep Labs | does medicare cover sleep study
-- [ ] medicare-macular-degeneration-eye-injections | Medicare and Macular Degeneration: Eye Injections and Costs | does medicare cover eye injections for macular degeneration
-- [ ] medicare-knee-injections | Does Medicare Cover Knee Injections? Cortisone and Gel Shots | does medicare cover gel injections for knees
-- [ ] medicare-compression-garments-lymphedema | Does Medicare Cover Compression Stockings? The Lymphedema Rule | does medicare cover compression stockings
 - [ ] medicare-pacemaker-heart-procedures | Does Medicare Cover Pacemakers and Heart Stents? | does medicare cover pacemaker surgery
 - [ ] medicare-allergy-testing-shots | Does Medicare Cover Allergy Testing and Allergy Shots? | does medicare cover allergy testing
 - [ ] medicare-blood-pressure-monitor | Does Medicare Cover Blood Pressure Monitors for Home Use? | does medicare cover blood pressure monitors
