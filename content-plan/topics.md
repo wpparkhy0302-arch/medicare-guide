@@ -98,9 +98,29 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-macular-degeneration-eye-injections | Medicare and Macular Degeneration: Eye Injections and Costs | does medicare cover eye injections for macular degeneration
 - [x] medicare-knee-injections | Does Medicare Cover Knee Injections? Cortisone and Gel Shots | does medicare cover gel injections for knees
 - [x] medicare-compression-garments-lymphedema | Does Medicare Cover Compression Stockings? The Lymphedema Rule | does medicare cover compression stockings
+- [x] medicare-pacemaker-heart-procedures | Does Medicare Cover Pacemakers and Heart Stents? | does medicare cover pacemaker surgery
+- [x] medicare-allergy-testing-shots | Does Medicare Cover Allergy Testing and Allergy Shots? | does medicare cover allergy testing
+- [x] medicare-blood-pressure-monitor | Does Medicare Cover Blood Pressure Monitors for Home Use? | does medicare cover blood pressure monitors
+- [x] medicare-agent-broker-questions | Medicare Agents and Brokers: How They're Paid and What to Ask | how do medicare agents get paid
 
 ## Queue
-- [ ] medicare-pacemaker-heart-procedures | Does Medicare Cover Pacemakers and Heart Stents? | does medicare cover pacemaker surgery
-- [ ] medicare-allergy-testing-shots | Does Medicare Cover Allergy Testing and Allergy Shots? | does medicare cover allergy testing
-- [ ] medicare-blood-pressure-monitor | Does Medicare Cover Blood Pressure Monitors for Home Use? | does medicare cover blood pressure monitors
-- [ ] medicare-agent-broker-questions | Medicare Agents and Brokers: How They're Paid and What to Ask | how do medicare agents get paid
+
+## Proposed (needs approval — move to Queue to activate)
+- [ ] medicare-power-wheelchair-scooter | Does Medicare Cover Power Wheelchairs and Scooters? | does medicare cover power wheelchairs
+- [ ] medicare-hospital-bed-home | Does Medicare Cover a Hospital Bed at Home? | does medicare pay for hospital beds at home
+- [ ] medicare-cpap-machine-supplies | Does Medicare Cover CPAP Machines and Supplies? The 90-Day Rule | does medicare cover cpap supplies
+- [ ] medicare-heart-monitor-holter | Does Medicare Cover Holter and Wearable Heart Monitors? | does medicare cover heart monitors
+- [ ] medicare-echocardiogram-stress-test | Does Medicare Cover Echocardiograms and Stress Tests? | does medicare cover echocardiogram
+- [ ] medicare-lung-cancer-screening | Does Medicare Cover Lung Cancer Screening CT Scans? | does medicare cover lung cancer screening
+- [ ] medicare-psa-prostate-screening | Does Medicare Cover PSA Tests for Prostate Cancer? | does medicare cover psa test
+- [ ] medicare-glaucoma-eye-exam | Does Medicare Cover Glaucoma Tests and Eye Exams? | does medicare cover glaucoma test
+- [ ] medicare-diabetic-shoes | Does Medicare Cover Diabetic Shoes and Inserts? | does medicare cover diabetic shoes
+- [ ] medicare-ostomy-supplies | Does Medicare Cover Ostomy Supplies? Limits and Costs | does medicare cover ostomy supplies
+- [ ] medicare-wound-care | Does Medicare Cover Wound Care and Wound Supplies? | does medicare cover wound care
+- [ ] medicare-botox-migraine | Does Medicare Cover Botox for Migraines? | does medicare cover botox for migraines
+- [ ] medicare-tens-unit | Does Medicare Cover a TENS Unit for Pain? | does medicare cover tens unit
+- [ ] medicare-spinal-cord-stimulator | Does Medicare Cover Spinal Cord Stimulators? | does medicare cover spinal cord stimulator
+- [ ] medicare-varicose-veins | Does Medicare Cover Varicose Vein Treatment? | does medicare cover varicose vein treatment
+- [ ] medicare-eyelid-surgery | Does Medicare Cover Eyelid Surgery (Blepharoplasty)? | does medicare cover eyelid surgery
+- [ ] medicare-nutrition-therapy | Does Medicare Cover a Dietitian? Medical Nutrition Therapy | does medicare cover nutritionist
+- [ ] medicare-quit-smoking-counseling | Does Medicare Cover Quit-Smoking Programs and Medications? | does medicare cover smoking cessation
