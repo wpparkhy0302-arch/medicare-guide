@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import AuthorBio from '../../components/AuthorBio.astro';
 import Sources from '../../components/Sources.astro';
 import statesData from '../../data/states.json';
+import popularGuides from '../../data/popular-guides.json';
+import { getCollection } from 'astro:content';
 
 export function getStaticPaths() {
   return Object.entries(statesData).map(([abbr, data]) => ({
@@ -15,6 +17,9 @@ const { abbr, stateData } = Astro.props;
 const { name, cms_data } = stateData;
 const guideModules = import.meta.glob('../../data/state-guides/*.json', { eager: true });
 const guide: any = (guideModules[`../../data/state-guides/${stateData.slug}.json`] as any)?.default ?? null;
+const allGuides = await getCollection('guides');
+const guideById = new Map(allGuides.map((g: any) => [g.id, g]));
+const popularList: any[] = popularGuides.slugs.map((id: string) => guideById.get(id)).filter(Boolean);
 
 
 const pageSchema = JSON.stringify({
@@ -121,6 +126,16 @@ const reviewedDisplay = verified ? new Date(guide.reviewedOn + 'T00:00:00').toLo
         </article>
       ) : (
         <p class="guide-pending">We're still verifying the {name}-specific rules for this page against official sources. Until then, see our <a href="/guides">national Medicare guides</a> or call {ship.name ?? `the ${name} SHIP`} for free help.</p>
+      )}
+
+      {popularList.length > 0 && (
+        <section class="popular-guides" id="popular-questions">
+          <h2>Popular Medicare questions</h2>
+          <p>These national guides apply in {name} and every other state.</p>
+          <ul>
+            {popularList.map((g: any) => <li><a href={`/guides/${g.id}`}>{g.data.title}</a></li>)}
+          </ul>
+        </section>
       )}
 
       <!-- CMS Data Section -->
@@ -475,6 +490,10 @@ const reviewedDisplay = verified ? new Date(guide.reviewedOn + 'T00:00:00').toLo
   }
   .back-btn:hover { background: #eff6ff; text-decoration: none; }
   .state-guide { max-width: 760px; margin: 2rem auto; }
+  .popular-guides { max-width: 760px; margin: 2rem auto; }
+  .popular-guides h2 { font-size: 1.35rem; color: #0f3578; margin-bottom: 0.5rem; }
+  .popular-guides ul { padding-left: 1.2rem; line-height: 1.9; }
+  .popular-guides a { color: #0f3578; }
   .guide-intro { font-size: 1.05rem; color: #334155; line-height: 1.75; margin-bottom: 1.5rem; }
   .guide-section { margin: 2rem 0; scroll-margin-top: 1rem; }
   .guide-section h2 { font-size: 1.35rem; color: #0f3578; margin-bottom: 0.75rem; }
