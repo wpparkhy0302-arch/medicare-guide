@@ -104,8 +104,18 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-agent-broker-questions | Medicare Agents and Brokers: How They're Paid and What to Ask | how do medicare agents get paid
 
 ## Queue
+- [ ] medicare-dental-coverage | Does Medicare Cover Dental? What Original Medicare and Advantage Plans Pay in 2027 | does medicare cover dental; medicare advantage dental plans; medicare dental coverage | NEW (link both ways with medicare-dentures-implants-coverage-2026)
+- [ ] UPDATE medicare-hearing-aids | Does Medicare Cover Hearing Aids? What Original Medicare and Advantage Plans Pay in 2027 | does medicare cover hearing aids; medicare hearing aids coverage | UPDATE existing guide
+- [ ] medicare-open-enrollment | When Is Medicare Open Enrollment? Every 2027 Enrollment Period Explained | medicare open enrollment; medicare annual enrollment; medicare enrollment periods | NEW (cover Oct 15–Dec 7, the Jan 1–Mar 31 MA Open Enrollment and General Enrollment periods now under way; link to medicare-enrollment-january-march, medicare-special-enrollment-periods, medigap-open-enrollment-period)
+- [ ] medicare-eye-exams-vision | Does Medicare Cover Eye Exams and Glasses? Medicare Vision Coverage in 2027 | does medicare cover eye exams; medicare vision coverage | NEW (routine exams, glaucoma/diabetic eye exams, glasses after cataract surgery; link to medicare-vision-cataract and medicare-macular-degeneration-eye-injections)
+- [ ] UPDATE medicare-skilled-nursing-facility | Does Medicare Cover Nursing Home Care? Rehab Rules and 2027 Costs | medicare nursing home coverage | UPDATE existing guide
+- [ ] UPDATE medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify | dual eligible medicare medicaid | UPDATE existing guide
+- [ ] UPDATE medicare-assisted-living | Does Medicare Cover Assisted Living? What It Pays and Who Does | does medicare cover assisted living | UPDATE existing guide
+- [ ] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
+- [ ] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
 
 ## Proposed (needs approval — move to Queue to activate)
+<!-- 2026-12-27: these predate the keyword research; most are low-volume. Keep for later; prefer Tier 1/2 long tails in new proposals. -->
 - [ ] medicare-power-wheelchair-scooter | Does Medicare Cover Power Wheelchairs and Scooters? | does medicare cover power wheelchairs
 - [ ] medicare-hospital-bed-home | Does Medicare Cover a Hospital Bed at Home? | does medicare pay for hospital beds at home
 - [ ] medicare-cpap-machine-supplies | Does Medicare Cover CPAP Machines and Supplies? The 90-Day Rule | does medicare cover cpap supplies

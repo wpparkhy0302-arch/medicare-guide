@@ -53,3 +53,44 @@ Do **not** put an H1 in the body (the template renders the title).
 - [ ] `npm ci && npx astro build` passes
 - [ ] Word count 1,500–2,500 (excluding frontmatter)
 - [ ] Topic checked off in `content-plan/topics.md`
+
+---
+
+## Keyword priorities (added 2026-12-27 — overrides older rules where they conflict)
+Source: Google Ads Keyword Planner, US / English, Dec 2025–Nov 2026, pulled 2026-12-27 (4,109 keywords).
+Volumes are **ranges** (10K–100K / 1K–10K / 100–1K / 10–100 / 0–10). Never quote them as exact numbers, and never put them in articles.
+
+**Main finding:** search demand sits in question/topic keywords, not "state × topic" ones.
+- `does medicare cover dental` → 10K–100K (low competition)
+- `medicare dental coverage in texas` → 0–10
+- `medicare coverage by state` → 10–100
+
+So: **do not mass-produce state pages.** Keep existing state pages; new work goes to national question-style guides.
+
+### Topic priority
+- **Tier 1 (10K–100K):** dental (`does medicare cover dental`, `medicare advantage dental plans`), hearing aids (`medicare hearing aids coverage`, `does medicare cover hearing aids`), enrollment periods (`medicare open enrollment`, `medicare annual enrollment`), OTC benefits.
+- **Tier 2 (1K–10K):** `medicare dental coverage`, `medicare vision coverage`, `does medicare cover eye exams`, `medicare nursing home coverage`, `does medicare cover assisted living`, `dual eligible medicare medicaid`, `medicare enrollment periods`, `does medicare cover dental implants`.
+- **Tier 3 (100–1K long tail):** answer these as H2 sub-sections and FAQs inside the Tier 1/2 guides, not as thin standalone posts.
+
+### New guide vs. update an existing one
+Before writing, grep `src/content/guides/` (titles, slugs, FAQs) for the same search intent.
+- **Same intent already covered → update the existing guide instead of a new file.** Updating means: question-style title, refreshed numbers for the current year, added long-tail H2s/FAQs, more internal links, re-verified sources. Keep the slug and `datePublished`; set `dateModified` to today (KST).
+- Different intent (e.g. general dental vs. dentures/implants) → new guide, and cross-link both ways.
+
+### Article rules from the keyword research
+- Title = the real search question, e.g. "Does Medicare Cover Dental? What Original Medicare and Advantage Plans Pay in 2027". (The template renders the title as the H1.)
+- First paragraph answers the question directly: conclusion first, then conditions and exceptions.
+- `##` headings are related long-tail questions (e.g. implants, dentures, Advantage plan differences, cost).
+- FAQ answers are 2–3 self-contained sentences.
+- `description` = a one-sentence answer to the question.
+- Internal links go to related guides **and** to state pages where relevant. When a new Tier 1/2 guide is published, add its slug to `src/data/popular-guides.json` so every state page links to it.
+- Schema: the guide template already outputs Article + BreadcrumbList + FAQPage JSON-LD from frontmatter. Don't add JSON-LD in the body.
+- Never invent plan-specific benefit amounts (e.g. "plans give $2,000 for dental"). Use only figures from CMS/Medicare.gov/state sources, or KFF for averages, with the year named.
+- Keep the "not advice" stance; never read like a sales pitch for a plan.
+
+### Pre-publish check (every daily run)
+1. Does each topic connect to a Tier 1/2 topic above (or a long-tail of one)?
+2. Does it duplicate an existing guide's search intent? If so, switch to updating that guide.
+3. Is the title phrased as a real search question?
+4. Are sources, the year of every figure, and the not-advice framing in place?
+5. Are internal links and (template-generated) schema in place?
