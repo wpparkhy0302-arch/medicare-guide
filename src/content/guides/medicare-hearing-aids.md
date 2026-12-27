@@ -1,9 +1,9 @@
 ---
-title: "Does Medicare Cover Hearing Aids? What Pays and What You'll Owe"
-description: "Original Medicare doesn't cover hearing aids or fitting exams, but Part B covers diagnostic hearing tests and cochlear implants. See every option, including Medicare Advantage."
+title: "Does Medicare Cover Hearing Aids? What Original Medicare and Advantage Plans Pay in 2027"
+description: "No, Original Medicare doesn't cover hearing aids or fitting exams, but Part B covers diagnostic hearing tests and cochlear implants, and most Advantage plans offer some hearing benefit."
 author: "Jinsoo Park"
 datePublished: "2026-12-04"
-dateModified: "2026-12-04"
+dateModified: "2026-12-27"
 category: "Coverage"
 takeaways:
   - "<strong>Original Medicare doesn't cover hearing aids</strong> or the exams to fit them. You pay the full cost, and Medigap doesn't fill that gap."
@@ -12,7 +12,7 @@ takeaways:
   - "<strong>96% of individual Medicare Advantage plans</strong> offer some hearing coverage in 2027, according to KFF. Over-the-counter hearing aids are another lower-cost route for adults with perceived mild to moderate loss."
 faq:
   - q: "Does Medicare pay for hearing aids at all?"
-    a: "Original Medicare (Part A and Part B) does not pay for hearing aids or for exams to fit them, so you pay the full price. The main ways people get help are a Medicare Advantage plan with a hearing benefit, Medicaid in states that cover adult hearing aids, or buying lower-cost over-the-counter hearing aids if their loss is mild to moderate."
+    a: "Original Medicare (Part A and Part B) does not pay for hearing aids or for exams to fit them, so you pay the full price. The main ways people get help are a Medicare Advantage plan with a hearing benefit, Medicaid in states that cover adult hearing aids, VA care for eligible veterans, or lower-cost over-the-counter hearing aids for mild to moderate loss."
   - q: "Does Medicare cover a hearing test?"
     a: "Part B covers diagnostic hearing and balance exams when a doctor or other provider orders them to find out whether you need medical treatment. You pay 20% of the Medicare-approved amount after the Part B deductible, plus a facility copayment in a hospital outpatient department. A test done only to fit a hearing aid isn't covered."
   - q: "Can I see an audiologist without a referral on Medicare?"
@@ -20,9 +20,9 @@ faq:
   - q: "Does Medicare cover cochlear implants?"
     a: "Yes. Medicare lists cochlear implants among the surgically implanted prosthetic devices it covers. Whether Part A or Part B pays depends on whether the surgery is inpatient or outpatient. Under Part B you pay 20% of the Medicare-approved amount after the deductible, and the supplier must participate in Medicare."
   - q: "Do Medicare Advantage plans cover hearing aids?"
-    a: "Most offer some hearing coverage: KFF found 96% of individual Medicare Advantage plans include a hearing benefit in 2027. Benefits vary widely. Many plans limit which brands or providers you can use, cap the dollar amount, or require prior authorization. Read the plan's Evidence of Coverage before you enroll."
-  - q: "Can I use over-the-counter hearing aids if I'm on Medicare?"
-    a: "Yes. Being on Medicare doesn't affect your ability to buy them. The FDA's OTC category, which took effect October 17, 2022, is for adults 18 and older with perceived mild to moderate hearing loss. Original Medicare won't pay for them, but some Medicare Advantage hearing benefits may; check with your plan."
+    a: "Most offer some hearing coverage: KFF found 96% of individual Medicare Advantage plans include a hearing benefit in 2027. Benefits vary in cost sharing, how often you can use them and annual dollar caps, and some require prior authorization, so read the plan's Evidence of Coverage before you enroll."
+  - q: "Does Medigap cover hearing aids?"
+    a: "No. Medigap only pays toward your share of services Original Medicare covers, and hearing aids aren't one of them. A Medigap plan can help with the 20% coinsurance on covered hearing care, such as a doctor-ordered diagnostic hearing exam or a cochlear implant."
 related:
   - medigap-vs-medicare-advantage
   - medicare-advantage-hmo-vs-ppo
@@ -42,15 +42,25 @@ sources:
     url: "https://www.kff.org/medicare/medicare-advantage-in-2026-premiums-out-of-pocket-limits-supplemental-benefits-and-prior-authorization/"
   - label: "Federal Register (CMS-8092-N) — CY 2027 Part B premiums and deductible"
     url: "https://public-inspection.federalregister.gov/2026-23601.pdf"
+  - label: "KFF — Medicaid benefits: hearing aids and other hearing devices (state indicator)"
+    url: "https://www.kff.org/medicaid/state-indicator/hearing-aids/"
+  - label: "U.S. Department of Veterans Affairs — VA hearing aids fact sheet"
+    url: "https://www.prosthetics.va.gov/audiology/docs/VA-Hearing-Aids-Fact-Sheet.pdf"
+  - label: "IRS — Topic no. 502, Medical and dental expenses"
+    url: "https://www.irs.gov/taxtopics/tc502"
+  - label: "Medicare.gov — Open Enrollment"
+    url: "https://www.medicare.gov/health-drug-plans/open-enrollment"
 ---
 
-If you or a parent is starting to miss conversations, the first money question is usually whether Medicare will help pay for hearing aids. The short answer: Original Medicare won't. But Medicare does pay for some hearing care, and there are a few realistic ways to bring the cost of the devices down. This guide sorts out which is which.
+Does Medicare cover hearing aids? **No, not under Original Medicare.** Part A and Part B don't pay for hearing aids or the exams to fit them, and Medigap doesn't fill that gap. Medicare does pay for doctor-ordered diagnostic hearing exams and for cochlear implants, and **96% of individual Medicare Advantage plans** offer some hearing benefit in 2027. Medicaid in some states, the VA and over-the-counter hearing aids are the other main routes. This guide covers each, with 2027 costs.
 
 ## Does Medicare cover hearing aids? The direct answer
 
-**No, not under Original Medicare.** Part A and Part B don't cover hearing aids, and they don't cover the exams used to fit them. If you buy hearing aids while on Original Medicare alone, you pay the whole bill.
+**No, not under Original Medicare.** Medicare.gov lists both hearing aids and exams for fitting them as not covered. If you buy hearing aids while on Original Medicare alone, you pay the whole bill, including any fittings and follow-up adjustments.
 
-A Medigap (Medicare Supplement) policy doesn't change that. Medigap helps with your share of costs for services Medicare covers. Hearing aids aren't a covered service, so there's no Medicare share for Medigap to pick up.
+### Does Medigap cover hearing aids?
+
+No. A Medigap (Medicare Supplement) policy helps with your share of costs for services Medicare covers. Hearing aids aren't a covered service, so there's no Medicare share for Medigap to pick up. Medigap *can* help with the 20% coinsurance on the hearing care Medicare does cover, listed below.
 
 What Medicare *does* cover is the medical side of hearing:
 
@@ -145,7 +155,7 @@ Margaret, 71, has Original Medicare and a Medigap plan. It's February 2027, and 
 - She's quoted **$4,000** for a pair of prescription hearing aids. Medicare and Medigap pay $0 of that.
 - **Total for the year on this path: $4,180**, plus any later fittings.
 
-Now suppose she had chosen a Medicare Advantage plan with a hearing benefit that pays a **$1,000 allowance per ear** through the plan's hearing vendor.
+Now suppose she had chosen a Medicare Advantage plan with a hearing benefit that pays a **$1,000 allowance per ear** through the plan's hearing vendor. That figure is made up to show the math, not a typical amount: real plans range from discount programs to fixed copays by device tier, and you'd need the plan's Evidence of Coverage for the actual terms.
 
 - The diagnostic exam is billed under the plan's own cost sharing, say a $40 specialist copay.
 - The same $4,000 pair is available through the vendor. The plan pays $2,000 ($1,000 × 2), and she pays the other **$2,000**.
@@ -163,8 +173,24 @@ The cheapest path depends on her hearing, the devices she needs and the specific
 - **Choosing a plan only for the hearing perk.** A generous hearing allowance is a small amount next to the plan's out-of-pocket limit and network.
 - **Buying OTC devices for severe loss.** The FDA says OTC hearing aids aren't intended for severe or profound hearing loss.
 
-## Other places to look for help
+## Does Medicaid cover hearing aids for seniors?
 
-- **Medicaid.** Some state Medicaid programs cover hearing aids for adults. Rules differ by state, so ask your state Medicaid office. If you have both Medicare and Medicaid, a Dual Eligible Special Needs Plan may also include hearing benefits.
-- **Veterans.** If you're eligible for VA health care, ask the VA about hearing services.
-- **Free counseling.** Your State Health Insurance Assistance Program (SHIP) gives free, unbiased help comparing Medicare Advantage hearing benefits and costs. Find yours at [shiphelp.org](https://www.shiphelp.org), or call 1-800-MEDICARE (1-800-633-4227).
+In some states. Medicaid coverage of hearing aids for adults isn't the same everywhere: whether your state covers them, and with what limits, depends on where you live, and KFF's state-by-state tracker shows a mix of states that do and don't. Ask your state Medicaid office for the current rules. If you qualify for both Medicare and Medicaid, Medicaid can pay for services Medicare doesn't cover, and a Dual Eligible Special Needs Plan may add its own hearing benefit. Our guide to [dual eligibility and D-SNPs](/guides/medicare-dual-eligible-dsnp) explains how that works, and each state page, such as our [Ohio Medicare page](/states/ohio), lists local contacts.
+
+## Does the VA provide hearing aids?
+
+If you're a veteran enrolled in VA health care, check with VA audiology before you buy. The VA's hearing aid fact sheet says veterans who are enrolled and eligible for VA care can get hearing aids, that a service-connected disability isn't required, and that there's no charge for the hearing aids themselves, though a visit copay may apply depending on your eligibility. You can keep Medicare and use VA care at the same time; our guide on [whether you need Medicare if you have VA benefits](/guides/medicare-and-va-benefits) covers how the two fit together.
+
+## Are hearing aids tax deductible?
+
+They can be. The IRS lists hearing aids among deductible medical expenses. You can deduct only the part of your total unreimbursed medical and dental costs that's above **7.5% of your adjusted gross income**, and only if you itemize on Schedule A.
+
+Using Margaret's first path above: if her adjusted gross income were $40,000, the threshold would be $3,000. With $4,180 in hearing costs and no other medical bills, $1,180 would count toward her itemized deductions. If the standard deduction is larger than her itemized total, the hearing aids give her no tax benefit.
+
+## When can you switch to a plan with hearing coverage?
+
+You can't join a Medicare Advantage plan just because you need hearing aids today. The main windows are **Open Enrollment from October 15 to December 7**, with coverage starting January 1, and, if you're already in Medicare Advantage, a one-time change between January 1 and March 31. See our guide to [Medicare open enrollment and every enrollment period](/guides/medicare-open-enrollment) for all the dates. Dental and vision benefits work the same way; see [does Medicare cover dental](/guides/medicare-dental-coverage) and [Medicare eye exam coverage](/guides/medicare-eye-exams-vision).
+
+## Where to get free help
+
+Your State Health Insurance Assistance Program (SHIP) gives free, unbiased help comparing Medicare Advantage hearing benefits and costs. Find yours at [shiphelp.org](https://www.shiphelp.org), or call 1-800-MEDICARE (1-800-633-4227). This guide explains coverage rules and isn't advice to choose any particular plan.
