@@ -5,8 +5,10 @@ interface Props {
   noindex?: boolean;
   image?: string;
   ogType?: 'website' | 'article';
+  /** The page draws its own header and independence notice (homepage hero). */
+  bareTop?: boolean;
 }
-const { title, noindex = false, image = '/og/default.png', ogType = 'website', description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
+const { title, noindex = false, image = '/og/default.png', ogType = 'website', bareTop = false, description = "Find Medicare dental, vision, hearing aids, and nursing home coverage information for every US state." } = Astro.props;
 
 const orgSchema = JSON.stringify({
   "@context": "https://schema.org",
@@ -118,6 +120,7 @@ const orgSchema = JSON.stringify({
       padding: 2rem 1rem;
       margin-top: 3rem;
     }
+    footer.flush { margin-top: 0; background: #0b2450; }
     .footer-inner {
       max-width: 1200px;
       margin: 0 auto;
@@ -166,6 +169,8 @@ const orgSchema = JSON.stringify({
   </style>
 </head>
 <body>
+  {!bareTop && (
+  <Fragment>
   <header>
     <div class="header-inner">
       <a class="logo" href="/">
@@ -184,7 +189,7 @@ const orgSchema = JSON.stringify({
     </div>
   </header>
 
-  <!-- Independence notice -->
+  {/* Independence notice */}
   <div class="independence-bar">
     <div class="notice-inner">
       This site is independent and not affiliated with the U.S. government or Medicare. Always verify with
@@ -192,12 +197,14 @@ const orgSchema = JSON.stringify({
       <a href="https://www.shiphelp.org" target="_blank" rel="noopener noreferrer">your state SHIP counselor</a>.
     </div>
   </div>
+  </Fragment>
+  )}
 
   <main>
     <slot />
   </main>
 
-  <footer>
+  <footer class:list={[{ flush: bareTop }]}>
     <div class="footer-inner">
       <div class="footer-col">
         <h4>Medicare Coverage</h4>
