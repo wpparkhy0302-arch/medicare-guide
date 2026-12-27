@@ -2,12 +2,15 @@
   "_note": "National guides linked from every state page (in this order). Only slugs that exist in src/content/guides are shown. The daily run adds new priority guides here.",
   "slugs": [
     "medicare-hearing-aids",
+    "medicare-dental-coverage",
     "medicare-dentures-implants-coverage-2026",
+    "medicare-eye-exams-vision",
     "medicare-vision-cataract",
     "medicare-skilled-nursing-facility",
     "medicare-assisted-living",
     "medicare-dual-eligible-dsnp",
     "medicare-advantage-flex-card-otc",
-    "medicare-enrollment-january-march"
+    "medicare-enrollment-january-march",
+    "medicare-open-enrollment"
   ]
 }

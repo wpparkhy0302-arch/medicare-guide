@@ -102,6 +102,8 @@ Two details trip people up:
 
 Here's the gap: **Original Medicare doesn't cover routine eye exams** for glasses or contacts, and it doesn't cover the glasses or contacts themselves outside the cataract exception. CMS also lists surgery, glasses or contacts to correct presbyopia or astigmatism as not covered.
 
+For a full breakdown of which eye exams Medicare pays for, including refraction charges, see our guide to [Medicare eye exam and vision coverage](/guides/medicare-eye-exams-vision).
+
 That's why vision is one of the most common Medicare Advantage extras. KFF found **99% of individual Medicare Advantage plans offer some vision coverage in 2027**. As with any extra benefit, the details matter: check the yearly allowance for frames and lenses, how often you can use it, and whether you have to use a specific vision network.
 
 If you stay with Original Medicare, some people buy a separate vision plan or pay cash at a discount optical store. A Medigap policy won't cover routine eye care.
