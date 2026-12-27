@@ -16,6 +16,8 @@ If you search this question, almost every page gives you the same three-word ans
 
 So let's skip the dead end. Original Medicare (Part A and Part B) does not cover routine dentures or dental implants. But there are **five real paths** that either cover this work or cut the cost dramatically, and most people qualify for at least one of them. This guide walks through each path, what it actually covers, and roughly what you'll pay out of pocket in 2026 — so you can figure out your move instead of just confirming the bad news.
 
+For routine dental care in general (cleanings, fillings, extractions) and the medical situations where Medicare does pay for dental work, see our guide: [Does Medicare cover dental?](/guides/medicare-dental-coverage)
+
 ## Quick reference: your 5 paths at a glance
 
 | Path | Covers dentures? | Covers implants? | Typical out-of-pocket | Best for |
