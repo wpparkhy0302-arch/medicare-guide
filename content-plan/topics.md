@@ -109,9 +109,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] UPDATE medicare-skilled-nursing-facility | Does Medicare Cover Nursing Home Care? Rehab Rules and 2027 Costs | medicare nursing home coverage | UPDATE existing guide
 - [x] UPDATE medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify | dual eligible medicare medicaid | UPDATE existing guide
 - [x] UPDATE medicare-assisted-living | Does Medicare Cover Assisted Living? What It Pays and Who Does | does medicare cover assisted living | UPDATE existing guide
+- [x] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
 
 ## Queue
-- [ ] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
 - [ ] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
 
 ## Proposed (needs approval — move to Queue to activate)
