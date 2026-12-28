@@ -1,33 +1,41 @@
 ---
-title: "What Is a D-SNP? How Dual Eligible Special Needs Plans Work"
-description: "What is a dual eligible special needs plan? A D-SNP is a Medicare Advantage plan for people with Medicare and Medicaid. See who can join, monthly switch rules and 2027 changes."
+title: "Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify"
+description: "You're dual eligible if you have Medicare and also qualify for Medicaid or a Medicare Savings Program, which can pay your premiums and cost-sharing and gives you Extra Help with drugs."
 author: "Jinsoo Park"
 datePublished: "2026-12-13"
-dateModified: "2026-12-13"
+dateModified: "2026-12-28"
 category: "Plan Choices"
 takeaways:
-  - "A <strong>D-SNP</strong> is a Medicare Advantage plan only for people who have both Medicare and Medicaid. It must include Part D drug coverage and care coordination, and it helps line up your Medicare and Medicaid benefits."
-  - "Since 2025, people with Medicaid or Extra Help can switch <strong>once a month</strong> to Original Medicare plus a standalone drug plan. People with <strong>full</strong> Medicaid can also join an <strong>integrated</strong> D-SNP once a month. Changes start the first day of the next month."
-  - "Starting in <strong>2027</strong>, many companies that run both a D-SNP and a Medicaid plan in the same area can only enroll <strong>new</strong> members who are also in their Medicaid plan. Current members can stay until 2030."
-  - "If you lose Medicaid, a D-SNP may keep you for a grace period of <strong>30 days to 6 months</strong>, and you get a <strong>3-month</strong> window to choose other coverage."
+  - "You're <strong>dual eligible</strong> if you have Medicare and also get Medicaid, either full benefits or help through a <strong>Medicare Savings Program</strong> (QMB, SLMB, QI or QDWI)."
+  - "Dual eligibles get <strong>Extra Help automatically</strong>. In 2027, Medicare.gov lists drug copays of up to <strong>$5.80 for generics</strong> and <strong>$14.40 for brand-name drugs</strong>."
+  - "A <strong>D-SNP</strong> is a Medicare Advantage plan only for people with both programs. You can leave one for Original Medicare plus a drug plan <strong>any month</strong>."
+  - "In 2026, the QMB program's federal limits are <strong>$1,350 a month</strong> in income and <strong>$9,950</strong> in resources for one person. Some states allow more."
 faq:
-  - q: "Who is eligible for a dual eligible special needs plan?"
-    a: "You need Medicare Part A and Part B, you must live in the plan's service area, and you must have Medicaid. Some D-SNPs accept both full-benefit and partial-benefit dual eligibles, such as people whose only Medicaid help is a Medicare Savings Program; others accept only full-benefit enrollees. Each plan's eligibility rules depend on its contract with your state."
+  - q: "What does it mean to be dual eligible?"
+    a: "It means you're enrolled in Medicare and also qualify for Medicaid. Full-benefit duals get Medicaid services on top of Medicare, while partial-benefit duals get help only with Medicare premiums and sometimes cost-sharing through a Medicare Savings Program."
+  - q: "How do I qualify for both Medicare and Medicaid?"
+    a: "You need Medicare, plus income and resources under your state's Medicaid or Medicare Savings Program limits. For 2026, the federal QMB limits are $1,350 a month in income and $9,950 in resources for an individual, and some states use higher limits. Apply through your state Medicaid office."
+  - q: "What extra benefits do dual eligibles get?"
+    a: "Depending on your level of Medicaid, the state may pay your Part B premium, your Part A and B deductibles and coinsurance, and services Medicare doesn't cover, such as long-term care. You also get Extra Help with Part D drug costs automatically."
   - q: "Can I switch D-SNPs any month?"
-    a: "It depends on the plan. If you have full Medicaid, the integrated care Special Enrollment Period lets you join or switch to an integrated D-SNP once a calendar month, starting the first of the next month. The separate monthly SEP for Medicaid and Extra Help only lets you move to Original Medicare with a standalone Part D plan, or switch standalone drug plans. It can't be used to join a regular D-SNP."
-  - q: "What is the difference between an integrated D-SNP and a regular D-SNP?"
-    a: "In an integrated D-SNP, the plan or a Medicaid plan run by the same company also handles some or all of your Medicaid benefits, often with combined member materials and a unified appeals process. Less integrated D-SNPs coordinate with Medicaid but your Medicaid benefits come from somewhere else. Call 1-800-MEDICARE or the plan to find out which kind is offered in your area."
+    a: "It depends on the plan. Full-benefit duals can join or switch to an integrated D-SNP once a month using the integrated care SEP. The separate monthly SEP for Medicaid and Extra Help only lets you move to Original Medicare with a standalone drug plan, or change drug plans."
   - q: "What happens to my D-SNP if I lose Medicaid?"
-    a: "If the plan expects you to regain Medicaid within 6 months, it must keep you enrolled for a grace period of at least 30 days and up to 6 months. If you don't regain it, you're disenrolled. Medicare.gov says you get a chance to change plans that lasts 3 full months from the later of the date you lose eligibility or the date you're notified."
-  - q: "Do D-SNPs have premiums?"
-    a: "Medicare.gov says premiums vary by plan and may be charged in addition to the Part B premium. In practice, many dual eligibles have help paying Medicare costs. If you're in the QMB program, Medicaid pays your Part A and Part B premiums, deductibles and coinsurance, and providers can't bill you for Medicare cost-sharing on covered services."
+    a: "If the plan expects you to regain Medicaid, it keeps you for a grace period of at least 30 days and up to 6 months. If you don't regain it, you're disenrolled, and Medicare.gov says you get a window of 3 full months to choose other coverage."
   - q: "Do I have to join a D-SNP if I have Medicare and Medicaid?"
-    a: "No. A D-SNP is one option. You can also keep Original Medicare with a standalone Part D drug plan, or choose another Medicare Advantage plan during regular enrollment periods. Medicaid continues to provide its benefits either way, though how they're delivered depends on your state."
+    a: "No. A D-SNP is one option. You can keep Original Medicare with a standalone Part D plan, or choose another Medicare Advantage plan during regular enrollment periods, and Medicaid keeps providing its benefits either way."
 related:
   - medicare-savings-programs-extra-help
   - medicare-special-enrollment-periods
-  - medicare-advantage-hmo-vs-ppo
+  - medicare-skilled-nursing-facility
 sources:
+  - label: "Medicare.gov — Medicare Savings Programs (2026 limits)"
+    url: "https://www.medicare.gov/basics/costs/help/medicare-savings-programs"
+  - label: "Medicare.gov — Help with drug costs (Extra Help, 2027 copays)"
+    url: "https://www.medicare.gov/basics/costs/help/drug-costs"
+  - label: "Medicare.gov — Medicare costs (2027 amounts)"
+    url: "https://www.medicare.gov/basics/costs/medicare-costs"
+  - label: "MedPAC and MACPAC — Data Book: Beneficiaries Dually Eligible for Medicare and Medicaid (December 2025)"
+    url: "https://www.macpac.gov/wp-content/uploads/2026/10/Dec25_MedPAC_MACPAC_DualsDataBook-WEB508-FINAL.pdf"
   - label: "Medicare.gov — Special Needs Plans (SNP)"
     url: "https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/SNP"
   - label: "Medicare.gov — Special Enrollment Periods"
@@ -38,117 +46,128 @@ sources:
     url: "https://www.cms.gov/medicare/medicaid-coordination/about/dsnps"
   - label: "CMS — CY 2027 updates: 42 CFR 422.514(h) FAQs (April 13, 2026)"
     url: "https://www.cms.gov/files/document/cy-2027-updates-514h-faqs-4-13-2026-clean.pdf"
-  - label: "42 CFR 422.52 — Eligibility to elect an MA plan for special needs individuals"
-    url: "https://ecfr.io/Title-42/Section-422.52"
   - label: "CMS MLN006977 — Dually Eligible Beneficiaries Under Medicare and Medicaid"
     url: "https://www.cms.gov/files/document/beneficiaries-dually-eligible-medicare-medicaid.pdf"
-  - label: "Justice in Aging — Important changes to Special Enrollment Periods for low-income Medicare enrollees"
-    url: "https://justiceinaging.org/important-changes-in-2025-to-special-enrollment-periods-for-low-income-medicare-enrollees/"
+  - label: "KFF — Medicare Advantage 2027 Spotlight (Dec. 1, 2026)"
+    url: "https://kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/"
 ---
 
-This guide is for people who have both Medicare and Medicaid, and for the family members helping them sort through plan mail. A **dual eligible special needs plan (D-SNP)** is a type of Medicare Advantage plan that only people with both programs can join. It covers your Medicare hospital, medical and drug benefits, and it's designed to work alongside your Medicaid coverage. Whether one makes sense for you depends on your state, the plans near you, and which doctors you use.
+**You're dual eligible if you have Medicare and also qualify for Medicaid, either full Medicaid benefits or help through a Medicare Savings Program.** Being dual eligible can mean your state pays your Medicare premiums and some or all of your deductibles and coinsurance, you get Extra Help with prescription drugs automatically, and, with full Medicaid, you get services Medicare doesn't cover, such as long-term nursing home care. You can also join a dual eligible special needs plan (D-SNP), but you don't have to.
 
-The rules below come from Medicare.gov, CMS guidance for plans, and the federal regulations behind them. Links are at the bottom.
+According to the MedPAC and MACPAC data book published in December 2025, about **13.6 million** people were dually eligible in at least one month of 2022, and about three in four of them had full Medicaid benefits. This guide covers how to qualify, what you get, and how D-SNPs fit in.
 
-## What is a dual eligible special needs plan?
+## How do you qualify as dual eligible?
 
-Special needs plans (SNPs) are Medicare Advantage plans limited to specific groups. Medicare.gov lists three kinds: plans for people with certain chronic conditions (C-SNPs), plans for people living in institutions such as nursing homes (I-SNPs), and plans for people with both Medicare and Medicaid (D-SNPs).
+You need Medicare (Part A, Part B or both) and you must meet your state's Medicaid or Medicare Savings Program rules, which look at monthly income and countable resources such as bank accounts. Your state decides exactly what counts.
 
-Every SNP, including a D-SNP:
+The Medicare Savings Programs have federal baseline limits. Here are the 2026 figures from Medicare.gov, the latest listed there:
 
-- covers all the Part A and Part B services any Medicare Advantage plan must cover
-- **must include Medicare drug coverage (Part D)**
-- provides **care coordination** and tailors its benefits, provider choices and drug list to the people it serves
-- can't charge more than Original Medicare for certain services, such as chemotherapy, dialysis and skilled nursing facility care
+| Program | Income limit, individual / couple (monthly) | Resource limit, individual / couple | What it pays |
+|---|---|---|---|
+| QMB | $1,350 / $1,824 | $9,950 / $14,910 | Part A and B premiums, deductibles, coinsurance and copays |
+| SLMB | $1,616 / $2,184 | $9,950 / $14,910 | Part B premium |
+| QI | $1,816 / $2,455 | $9,950 / $14,910 | Part B premium (first come, first served; reapply yearly) |
+| QDWI | $5,405 / $7,299 | $4,000 / $6,000 | Part A premium for certain working people with disabilities |
 
-To join, you need **Part A and Part B**, you must **live in the plan's service area**, and you must have **Medicaid**. Every D-SNP must also have a contract with your state's Medicaid agency, which shapes who it can enroll and how it works with Medicaid.
+Limits are slightly higher in Alaska and Hawaii, and Medicare.gov notes some states qualify people above these amounts because they don't count certain income or resources. **Apply even if you're a little over.** Full Medicaid rules vary more by state, especially for people who need long-term care. Our guide to [Medicare Savings Programs and Extra Help](/guides/medicare-savings-programs-extra-help) explains how to apply.
+
+### How to apply
+
+There's no single "dual eligible" application. You apply for Medicaid or a Medicare Savings Program through your state. A typical path looks like this:
+
+1. **Gather proof** of income (Social Security award letter, pension statements) and resources (recent bank statements), plus your Medicare card.
+2. **Apply through your state Medicaid office**, online, by mail or in person. Some states also accept applications through local aging or social services offices.
+3. **Answer follow-up requests quickly.** Missing paperwork is a common reason applications stall.
+4. **Watch for your approval notice**, which says which program you qualify for and when it starts. Keep it; it's your proof if a provider bills you by mistake.
+5. **Renew on time.** States review eligibility regularly, and missing a renewal can end your benefits.
+
+If you also qualify for Extra Help, you don't need to file a separate application for it once you have Medicaid or a Medicare Savings Program.
 
 ## Full vs partial dual eligibility
 
-"Dual eligible" covers a wide range of people. The difference matters because some plans and some enrollment rights are only for full-benefit duals.
-
-| Your Medicaid help | What Medicaid pays | Usually called |
+| Your Medicaid help | Usually called | What you get |
 |---|---|---|
-| Full Medicaid benefits | Medicaid services beyond what Medicare covers, often along with help paying Medicare premiums and cost-sharing | Full-benefit dual |
-| Qualified Medicare Beneficiary (QMB) only | Part A and B premiums, deductibles, coinsurance and copays | Partial-benefit dual |
-| Specified Low-Income Medicare Beneficiary (SLMB) only | Part B premium | Partial-benefit dual |
-| Qualifying Individual (QI) | Part B premium | Partial-benefit dual |
-| Qualified Disabled and Working Individual (QDWI) | Part A premium | Partial-benefit dual |
+| Full Medicaid, often with an MSP | Full-benefit dual | Medicaid services beyond Medicare, plus help with Medicare costs |
+| QMB only | Partial-benefit dual | Medicare premiums and cost-sharing paid |
+| SLMB, QI or QDWI only | Partial-benefit dual | A Medicare premium paid |
 
-The QMB, SLMB, QI and QDWI programs are the Medicare Savings Programs. If you're not sure which group you're in, your state Medicaid office can tell you. Our guide to [Medicare Savings Programs and Extra Help](/guides/medicare-savings-programs-extra-help) explains the income limits and how to apply.
+The difference matters because some D-SNPs and one of the monthly enrollment options are only for full-benefit duals.
+
+## What benefits do dual eligibles get?
+
+### Help with Medicare premiums and cost-sharing
+
+In 2027 the standard Part B premium is **$209.40 a month** and the Part B deductible is **$292**, according to Medicare.gov. A Medicare Savings Program can take some or all of that off your plate.
+
+**Example: what QMB covers in 2027.** Say a QMB member on Original Medicare sees doctors enough to meet the deductible and run up $1,500 in Medicare-approved Part B charges after it.
+
+- Part B premiums: $209.40 × 12 = **$2,512.80**
+- Part B deductible: **$292**
+- 20% coinsurance on $1,500: **$300**
+- **Total the state covers: $3,104.80** that the person would otherwise owe, before counting any Part A costs such as the **$1,776** hospital deductible.
 
 ### The QMB billing protection
 
-One rule deserves its own mention. CMS says Original Medicare **and** Medicare Advantage providers can't charge people in the QMB program for Medicare Part A and Part B cost-sharing on covered services, even if the provider doesn't take Medicaid. If you're a QMB and get a bill for a Medicare deductible or coinsurance, tell the provider you're in the QMB program and call 1-800-MEDICARE if the bill isn't fixed.
+CMS says Original Medicare and Medicare Advantage providers can't bill people in the QMB program for Medicare Part A and B cost-sharing on covered services. If you're a QMB and get a bill for a Medicare deductible or coinsurance, tell the provider and call 1-800-MEDICARE if it isn't fixed.
 
-## Integrated D-SNPs vs other D-SNPs
+### Extra Help with drugs, automatically
 
-Not every D-SNP works the same way. The main split:
+Medicare.gov says you get Extra Help automatically if you have full Medicaid, a Medicare Savings Program, or SSI. For 2027 it lists a $0 plan deductible and drug copays of up to **$5.80** for generics and **$14.40** for brand-name drugs. Your premium depends on the plan you choose.
 
-- **Integrated D-SNPs.** The plan, or a Medicaid managed care plan run by the same company, also handles some or all of your Medicaid benefits. CMS uses labels such as FIDE SNP, HIDE SNP and "applicable integrated plan" for different levels of integration. CMS publishes combined Medicare-Medicaid member materials for some of these plans, and many integrated D-SNPs use a unified appeals and grievance process that covers both programs.
-- **Less integrated D-SNPs.** The plan coordinates with Medicaid but doesn't deliver your Medicaid benefits. Medicaid keeps paying separately, through your state or a separate Medicaid plan.
+### Medicaid services Medicare doesn't cover
 
-Medicare.gov notes that not all D-SNPs are integrated. To find out which kind is offered where you live, call the plan or 1-800-MEDICARE.
+With full Medicaid, your state may cover things such as long-term nursing home care, home and community-based services, and some dental, vision or transportation benefits. What's covered varies by state. Our [nursing home guide](/guides/medicare-skilled-nursing-facility) explains where Medicare's coverage stops and Medicaid's usually starts.
 
-## When you can join, switch or leave a D-SNP
+## What is a D-SNP?
 
-Like other Medicare Advantage plans, you can join a D-SNP during your Initial Enrollment Period and the fall Open Enrollment Period (October 15 to December 7). Dual eligibles also have extra chances, rebuilt by CMS in 2025:
+A **dual eligible special needs plan** is a Medicare Advantage plan only for people with both Medicare and Medicaid. Every D-SNP:
+
+- covers all Part A and Part B services
+- **must include Part D drug coverage**
+- provides **care coordination** and tailors its benefits and network to its members
+- must have a contract with your state's Medicaid agency
+
+To join, you need Part A and Part B, must live in the plan's area, and must have Medicaid. Some D-SNPs accept partial-benefit duals; others take only full-benefit members.
+
+KFF's 2027 analysis found special needs plans are much more likely than regular plans to offer extras such as an over-the-counter allowance (95% vs 58%) and in-home support services (20% vs 6%). Benefits vary by plan, so check the plan's Evidence of Coverage. Our guide to [Medicare OTC benefits and flex cards](/guides/medicare-advantage-flex-card-otc) explains how those allowances work.
+
+### Integrated vs other D-SNPs
+
+In an **integrated D-SNP**, the plan or a Medicaid plan run by the same company also handles some or all of your Medicaid benefits, often with combined member materials and one appeals process. In **less integrated D-SNPs**, Medicaid keeps paying separately. Call the plan or 1-800-MEDICARE to find out which kind serves your area.
+
+## When can dual eligibles change plans?
 
 | Enrollment option | Who can use it | What it lets you do | How often |
 |---|---|---|---|
-| Monthly Medicaid/Extra Help SEP | Full and partial duals, and people with Extra Help only | Leave a Medicare Advantage plan (including a D-SNP) for Original Medicare plus a standalone Part D plan, or switch standalone Part D plans | Once a calendar month |
-| Integrated care SEP | Full-benefit duals only | Join or switch to an integrated D-SNP aligned with your Medicaid plan | Once a calendar month |
-| Losing Medicaid SEP | People who lose Medicaid eligibility | Change Medicare plans | One window lasting 3 full months |
-| Regular Medicare enrollment periods | Everyone | Join any plan you're eligible for | Set times each year |
+| Monthly Medicaid/Extra Help SEP | Full and partial duals, and people with Extra Help | Leave Medicare Advantage for Original Medicare plus a standalone drug plan, or switch drug plans | Once a month |
+| Integrated care SEP | Full-benefit duals | Join or switch to an integrated D-SNP aligned with your Medicaid plan | Once a month |
+| Losing Medicaid SEP | People who lose Medicaid | Change Medicare plans | 3 full months |
+| Regular enrollment periods | Everyone | Join any plan you're eligible for | Set times each year |
 
-For both monthly SEPs, the change takes effect on the **first day of the next month**. These replaced an older quarterly SEP, which was last usable in September 2024.
+Changes under the monthly SEPs start the **first day of the next month**. They **can't** be used to join a regular, non-D-SNP Advantage plan. For the yearly windows, see our guide to [Medicare open enrollment](/guides/medicare-open-enrollment).
 
-One important limit: CMS says these monthly SEPs **can't** be used to enroll in a regular, non-D-SNP Medicare Advantage plan. Also, people flagged as at-risk under a Part D drug management program can't use the monthly Medicaid/Extra Help SEP.
+### Timeline: Rosa switches, then loses Medicaid
 
-## Timeline example: Rosa switches, then loses Medicaid
+- **February 14, 2027:** Rosa, 72, with full Medicaid, asks to join the integrated D-SNP that matches her Medicaid plan.
+- **March 1, 2027:** Her D-SNP coverage starts.
+- **September 2027:** Her state ends her Medicaid at renewal. Her plan expects she may requalify, so it keeps her during a **deemed continued eligibility** period of at least 30 days and up to 6 months, as set in its contract with the state.
+- **If she doesn't regain Medicaid**, she's disenrolled, and her window to choose new coverage lasts **3 full months** from the later of losing eligibility or being notified.
 
-**Rosa, 72**, has full Medicaid through a Medicaid managed care plan run by a company that also offers an integrated D-SNP in her county. She's in a regular Medicare Advantage plan.
+## What's changing for D-SNPs in 2027
 
-- **February 14, 2027:** Rosa asks to join the integrated D-SNP that matches her Medicaid plan, using the integrated care SEP.
-- **March 1, 2027:** Her D-SNP coverage starts, the first day of the following month.
-- **September 2027:** At her Medicaid renewal, Rosa's state finds her savings are over the limit and ends her Medicaid. Her plan expects she may requalify once she spends down, so she's treated as still eligible during a **deemed continued eligibility** period. Federal rules require this period to be at least **30 days** and no more than **6 months**; the plan's contract with the state sets the exact length.
-- **Within that period:** If Rosa regains Medicaid, she stays in the D-SNP. If not, she's disenrolled when the period ends.
-- **Her window to choose new coverage:** Medicare.gov says the SEP for losing Medicaid lasts **3 full months** from the later of the date she loses eligibility or the date she's notified. If she's disenrolled from the D-SNP, a separate SEP for losing special needs status begins the month she loses that status.
-
-If Rosa misses these windows, she may end up in Original Medicare without the extra coverage she wanted, so it's worth acting quickly when a Medicaid termination notice arrives.
-
-## What's changing in 2027
-
-From **January 1, 2027**, CMS rules at 42 CFR 422.514(h) apply to companies that run both a D-SNP and a Medicaid managed care plan for full-benefit duals in the same area:
-
-- The company can generally offer **only one D-SNP** for full-benefit duals in that overlapping area, with some exceptions.
-- **New enrollment** in that D-SNP is limited to people who are enrolled in, or in the process of enrolling in, the company's Medicaid plan.
-- **Current members aren't forced out in 2027.** CMS says existing members who aren't in the matching Medicaid plan can stay until **2030**, when these D-SNPs must enroll only people aligned with the company's Medicaid plan.
-- When a company combines plans, members may be **moved automatically** into the surviving D-SNP. You'd get a notice from the plan.
-- D-SNPs in areas where the company has no Medicaid plan aren't affected, and CMS says companies may still run separate D-SNPs for partial-benefit duals where the state allows it.
-
-What this means for you: if you got a letter this fall saying your D-SNP is merging or changing, read it carefully. If you're a full-benefit dual looking to join, the plan you can join may depend on which Medicaid plan you're in.
-
-## Is a D-SNP right for you? Trade-offs to weigh
-
-A D-SNP isn't automatically better. Some points to compare against Original Medicare with a standalone drug plan:
-
-- **Network.** Medicare.gov says some SNPs require you to use in-network providers except for emergencies, out-of-area urgent care and out-of-area dialysis. Check that your doctors, specialists and pharmacy are in the network. Our [HMO vs PPO guide](/guides/medicare-advantage-hmo-vs-ppo) explains how networks work.
-- **Coordination.** Care coordination and, in integrated plans, one point of contact can make life easier if you use many services.
-- **Extras.** SNPs may add benefits for the people they serve. Compare what's actually offered in your county rather than relying on ads.
-- **Flexibility.** Because of the monthly SEP, you can leave a D-SNP for Original Medicare and a drug plan in any month if it isn't working.
+From **January 1, 2027**, under 42 CFR 422.514(h), companies that run both a D-SNP and a Medicaid managed care plan for full-benefit duals in the same area generally can offer only one D-SNP for those members there, and **new enrollment** is limited to people in, or joining, the company's Medicaid plan. CMS says current members who aren't aligned can stay until **2030**. Some members may be moved automatically into a combined plan, with a notice from the plan.
 
 ## Common mistakes
 
-- **Assuming every D-SNP is integrated.** Ask whether the plan also handles your Medicaid benefits.
-- **Ignoring Medicaid renewal paperwork.** Losing Medicaid can mean losing the D-SNP after the grace period.
-- **Trusting a sales call.** Use Medicare's Plan Finder or a free counselor to compare plans. See our guide to [Medicare scam calls](/guides/medicare-scams).
-- **Thinking the monthly SEP lets you join any Medicare Advantage plan.** It doesn't.
+- **Not applying because income looks slightly too high.** Some states disregard income or resources.
+- **Ignoring Medicaid renewal mail.** Losing Medicaid can mean losing the D-SNP and your premium help.
+- **Paying a QMB-protected bill.** Providers can't charge you Medicare cost-sharing.
+- **Trusting a sales call.** See our guide to [Medicare scam calls](/guides/medicare-scams).
 
 ## Where to get free help
 
-- **1-800-MEDICARE (1-800-633-4227)**, TTY 1-877-486-2048, can tell you which D-SNPs serve your area and which are integrated.
-- **Your State Health Insurance Assistance Program (SHIP)** offers free, unbiased counseling. Find yours at [shiphelp.org](https://www.shiphelp.org).
-- **Your state Medicaid office** can confirm whether you're a full or partial dual and which Medicaid plan you're in.
+- **Your state Medicaid office** confirms whether you're a full or partial dual and handles applications. State contacts are on each state page, such as our [Ohio Medicare page](/states/ohio).
+- **SHIP counselors** offer free, unbiased help; find yours at [shiphelp.org](https://www.shiphelp.org).
+- **1-800-MEDICARE (1-800-633-4227)**, TTY 1-877-486-2048, can list D-SNPs in your area.
 
-This guide explains federal rules in general. Your state's contract with each D-SNP affects the details, so confirm with the plan or a counselor before switching.
+This guide explains federal rules in general and isn't advice about which plan to choose.
