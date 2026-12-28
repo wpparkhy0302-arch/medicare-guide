@@ -107,9 +107,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-open-enrollment | When Is Medicare Open Enrollment? Every 2027 Enrollment Period Explained | medicare open enrollment; medicare annual enrollment; medicare enrollment periods | NEW (cover Oct 15–Dec 7, the Jan 1–Mar 31 MA Open Enrollment and General Enrollment periods now under way; link to medicare-enrollment-january-march, medicare-special-enrollment-periods, medigap-open-enrollment-period)
 - [x] medicare-eye-exams-vision | Does Medicare Cover Eye Exams and Glasses? Medicare Vision Coverage in 2027 | does medicare cover eye exams; medicare vision coverage | NEW (routine exams, glaucoma/diabetic eye exams, glasses after cataract surgery; link to medicare-vision-cataract and medicare-macular-degeneration-eye-injections)
 - [x] UPDATE medicare-skilled-nursing-facility | Does Medicare Cover Nursing Home Care? Rehab Rules and 2027 Costs | medicare nursing home coverage | UPDATE existing guide
+- [x] UPDATE medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify | dual eligible medicare medicaid | UPDATE existing guide
 
 ## Queue
-- [ ] UPDATE medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify | dual eligible medicare medicaid | UPDATE existing guide
 - [ ] UPDATE medicare-assisted-living | Does Medicare Cover Assisted Living? What It Pays and Who Does | does medicare cover assisted living | UPDATE existing guide
 - [ ] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
 - [ ] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
