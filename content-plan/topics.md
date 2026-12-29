@@ -110,9 +110,9 @@ Format: `- [ ] slug | working title | main search query`
 - [x] UPDATE medicare-dual-eligible-dsnp | Dual Eligible for Medicare and Medicaid: Benefits, D-SNPs and How to Qualify | dual eligible medicare medicaid | UPDATE existing guide
 - [x] UPDATE medicare-assisted-living | Does Medicare Cover Assisted Living? What It Pays and Who Does | does medicare cover assisted living | UPDATE existing guide
 - [x] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
+- [x] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
 
 ## Queue
-- [ ] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
 
 ## Proposed (needs approval — move to Queue to activate)
 <!-- 2026-12-27: these predate the keyword research; most are low-volume. Keep for later; prefer Tier 1/2 long tails in new proposals. -->
