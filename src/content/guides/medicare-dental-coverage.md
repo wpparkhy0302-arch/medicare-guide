@@ -52,7 +52,7 @@ Medicare.gov is plain about it: in most cases, Medicare doesn't cover dental ser
 
 - Checkups, cleanings and dental X-rays
 - Fillings and crowns
-- Tooth extractions for ordinary decay or gum disease
+- Tooth extractions for ordinary decay or gum disease (see [when Medicare does pay for extractions and oral surgery](/guides/medicare-tooth-extraction-oral-surgery))
 - Root canals
 - Dentures, partials and dental plates
 - Dental implants

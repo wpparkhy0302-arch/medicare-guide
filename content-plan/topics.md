@@ -111,6 +111,7 @@ Format: `- [ ] slug | working title | main search query`
 - [x] UPDATE medicare-assisted-living | Does Medicare Cover Assisted Living? What It Pays and Who Does | does medicare cover assisted living | UPDATE existing guide
 - [x] UPDATE medicare-advantage-flex-card-otc | Medicare OTC Benefits and Flex Cards: What's Real in 2027 | medicare otc benefits | UPDATE existing guide
 - [x] UPDATE medicare-dentures-implants-coverage-2026 | Does Medicare Cover Dental Implants and Dentures? 2027 Options | does medicare cover dental implants | UPDATE existing guide (keep slug)
+- [x] medicare-tooth-extraction-oral-surgery | Does Medicare Cover Tooth Extractions and Oral Surgery? When Parts A and B Pay | does medicare cover tooth extraction; does medicare cover oral surgery | NEW (2027-01-01, chosen by the daily run while Queue was empty)
 
 ## Queue
 
