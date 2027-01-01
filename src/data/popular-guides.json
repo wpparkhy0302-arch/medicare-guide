@@ -11,6 +11,9 @@
     "medicare-dual-eligible-dsnp",
     "medicare-advantage-flex-card-otc",
     "medicare-enrollment-january-march",
-    "medicare-open-enrollment"
+    "medicare-open-enrollment",
+    "medicare-tooth-extraction-oral-surgery",
+    "medicaid-nursing-home-eligibility",
+    "medicare-pace-program"
   ]
 }

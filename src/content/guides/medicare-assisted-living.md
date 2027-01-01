@@ -127,7 +127,7 @@ Waivers often have enrollment caps and waiting lists, and not every community ac
 
 PACE (Program of All-Inclusive Care for the Elderly) is a Medicare and Medicaid program available in some areas. To join, you must be 55 or older, live in a PACE service area, need a nursing-home level of care as certified by your state, and be able to live safely in the community with PACE's help. A care team covers all Medicare and Medicaid services plus whatever else it decides you need, including personal care, adult day care and transportation.
 
-People with Medicaid pay no PACE premium. People with Medicare only pay a monthly premium for the long-term care portion and for Part D drugs. PACE generally doesn't pay assisted living rent, but some families use it to keep a parent at home longer instead of moving.
+People with Medicaid pay no PACE premium. People with Medicare only pay a monthly premium for the long-term care portion and for Part D drugs. PACE generally doesn't pay assisted living rent, but some families use it to keep a parent at home longer instead of moving. Our [PACE guide](/guides/medicare-pace-program) explains eligibility, costs and how enrollment works.
 
 ### VA Aid and Attendance for veterans and survivors
 
