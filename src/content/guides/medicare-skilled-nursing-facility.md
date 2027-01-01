@@ -180,7 +180,7 @@ Once skilled coverage ends, or if someone needs a nursing home only for daily he
 
 ### Does Medicaid take everything if a spouse is still at home?
 
-No. Federal **spousal impoverishment** rules let the spouse who stays at home keep a share of the couple's assets and income. For 2027, CMS set the community spouse resource allowance at a minimum of **$33,744** and a maximum of **$168,720**; each state picks its standard within that range. Home equity limits for 2027 range from $780,000 to $1,172,000 depending on the state. Rules on transfers, look-back periods and estate recovery are complex and state-specific, so talk to your state Medicaid office or an elder law attorney before moving money.
+No. Federal **spousal impoverishment** rules let the spouse who stays at home keep a share of the couple's assets and income. For 2027, CMS set the community spouse resource allowance at a minimum of **$33,744** and a maximum of **$168,720**; each state picks its standard within that range. Home equity limits for 2027 range from $780,000 to $1,172,000 depending on the state. Rules on transfers, look-back periods and estate recovery are complex and state-specific, so talk to your state Medicaid office or an elder law attorney before moving money. Our step-by-step guide to [qualifying for Medicaid nursing home care](/guides/medicaid-nursing-home-eligibility) covers the look-back, the spouse's allowances and estate recovery in more detail.
 
 If you might qualify for both programs, our guide to [dual eligibility and D-SNPs](/guides/medicare-dual-eligible-dsnp) explains how Medicare and Medicaid work together.
 
