@@ -114,6 +114,7 @@ Format: `- [ ] slug | working title | main search query`
 - [x] medicare-tooth-extraction-oral-surgery | Does Medicare Cover Tooth Extractions and Oral Surgery? When Parts A and B Pay | does medicare cover tooth extraction; does medicare cover oral surgery | NEW (2027-01-01, chosen by the daily run while Queue was empty)
 - [x] medicaid-nursing-home-eligibility | How Do You Qualify for Medicaid Nursing Home Care? Income, Assets and the 5-Year Look-Back | medicaid nursing home eligibility; medicaid look back period | NEW (2027-01-01, chosen by the daily run while Queue was empty)
 - [x] medicare-pace-program | What Is PACE? Medicare and Medicaid Care That Helps Seniors Stay Home | what is pace medicare; pace program eligibility | NEW (2027-01-01, chosen by the daily run while Queue was empty)
+- [x] UPDATE medicare-late-enrollment-penalty-2026 | How Much Is the Medicare Late Enrollment Penalty in 2027? Part B, D and A | medicare late enrollment penalty; part b late enrollment penalty 2027; part d late enrollment penalty | UPDATE existing guide (2027-01-01, keep slug)
 
 ## Queue
 
